@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 21선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 23선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-21",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-21T12:30:00+09:00",
+    "updatedAt": "2026-12-21T18:35:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -691,6 +691,66 @@
       "no": 21,
       "categoryLabel": "욕실·생활",
       "priceLabel": "5,790원"
+    },
+    {
+      "no": 22,
+      "id": "comet-blackout-curtain",
+      "brand": "코멧",
+      "name": "단열 아일렛 암막 커튼",
+      "option": "블랙 · 145 x 230 cm (1장)",
+      "fullName": "코멧 홈 단열 아일렛 암막 커튼, 블랙, 145 x 230 cm",
+      "category": "winter",
+      "categoryLabel": "겨울·난방",
+      "price": 9990,
+      "priceLabel": "9,990원",
+      "priceNote": "정가 13,590원 · 26% 할인 · 1장+커튼끈",
+      "originalPrice": 13590,
+      "discountRate": 26,
+      "rating": null,
+      "reviews": 81577,
+      "point": "상품평 8만+ 아일렛형 단열 암막 커튼, 봉에 끼우면 5분 설치",
+      "caution": "1장 단위(양쪽은 2장 필요)·커튼봉 별도, 밝은 색은 암막이 약해요.",
+      "link": "https://link.coupang.com/a/jEYxBVDY9k",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/145230-9990.html",
+      "imageAlt": "코멧 홈 단열 아일렛 암막 커튼 블랙",
+      "date": "2026-12-21",
+      "tags": [
+        "암막커튼",
+        "단열커튼",
+        "방한커튼"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-blackout-curtain.jpg"
+    },
+    {
+      "no": 23,
+      "id": "comet-wide-dehumidifier",
+      "brand": "코멧",
+      "name": "와이드 습기제거제 500g",
+      "option": "500g × 6개",
+      "fullName": "흡습면이 넓어 제습이 빠른 코멧 와이드 습기제거제, 500g, 6개",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 9990,
+      "priceLabel": "9,990원",
+      "priceNote": "1개당 1,665원 · 500g x 6개(총 3,000g)",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 5.0,
+      "reviews": 12285,
+      "point": "흡습면 넓은 와이드형·무향, 염화칼슘 100% 국내 제조",
+      "caution": "넘어지면 염화칼슘액이 샐 수 있어요. 버릴 때 물 버리고 분리배출 필요.",
+      "link": "https://link.coupang.com/a/jEYyLCzSCW",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/500g-6-9990.html",
+      "imageAlt": "코멧 와이드 습기제거제 500g",
+      "date": "2026-12-21",
+      "tags": [
+        "습기제거제",
+        "제습제",
+        "옷장냄새"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-wide-dehumidifier.jpg"
     }
   ]
 }
