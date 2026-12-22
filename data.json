@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 25선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 27선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-22",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-22T09:05:00+09:00",
+    "updatedAt": "2026-12-22T12:35:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -813,6 +813,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-vacuum-tumbler-900ml.jpg"
+    },
+    {
+      "no": 26,
+      "id": "homplanet-motion-sensor-led-round",
+      "brand": "홈플래닛",
+      "name": "모션감지 충전식 LED 원형 센서등",
+      "option": "화이트·옐로우 · 1개",
+      "fullName": "홈플래닛 간편하게 부착하는 모션감지 충전식 LED 스마트 원형 센서등, 1개",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 6630,
+      "priceLabel": "6,630원",
+      "priceNote": "정가 13,000원 · 49% 할인 · 화이트·옐로우 동일가 · 1개",
+      "originalPrice": 13000,
+      "discountRate": 49,
+      "rating": 4.4,
+      "reviews": 5738,
+      "point": "전선 없이 자석·철판 스티커로 붙이는 충전식 원형 센서등, 상품평 5,700+·6,630원",
+      "caution": "보조등 밝기라 넓은 공간엔 어둡고 20~30초면 꺼져요. 감도·자석·충전 불량 후기가 있어 받으면 테스트 필수.",
+      "link": "https://link.coupang.com/a/jGc8TeuihU",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/led-6630.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/led-6630.html",
+      "imageAlt": "홈플래닛 모션감지 충전식 LED 원형 센서등",
+      "date": "2026-12-22",
+      "tags": [
+        "센서등",
+        "무드등",
+        "현관조명"
+      ],
+      "featured": false,
+      "image": "assets/img/items/homplanet-motion-sensor-led-round.jpg"
+    },
+    {
+      "no": 27,
+      "id": "comet-kitchen-glass-container-450ml",
+      "brand": "코멧 키친",
+      "name": "유리 밀폐용기 450ml 8개 세트",
+      "option": "450ml · 8개",
+      "fullName": "코멧 키친 유리 밀폐용기 세트, 8개, 450ml",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 19990,
+      "priceLabel": "19,990원",
+      "priceNote": "정가 64,700원 · 69% 할인 · 세트당 2,499원 · 16개 38,700원",
+      "originalPrice": 64700,
+      "discountRate": 69,
+      "rating": 4.7,
+      "reviews": 2830,
+      "point": "냄새·색배임 없는 내열 유리 450ml 8개 세트, 개당 2,499원·4면 결착",
+      "caution": "무겁고 깨질 수 있어요. 뚜껑은 전자레인지·오븐 불가, 실리콘 패킹은 분리 세척. 450ml는 국·찌개 1인분엔 작아요.",
+      "link": "https://link.coupang.com/a/jGc9ZAbEDk",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/450ml-8-19990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/450ml-8-19990.html",
+      "imageAlt": "코멧 키친 유리 밀폐용기 450ml 8개 세트",
+      "date": "2026-12-22",
+      "tags": [
+        "유리밀폐용기",
+        "반찬통",
+        "밀폐용기"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-kitchen-glass-container-450ml.jpg"
     }
   ]
 }
