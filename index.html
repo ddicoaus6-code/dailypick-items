@@ -26,6 +26,35 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Google tag (gtag.js) · GA4 DailyPick Items -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YYQ4LZ4HV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YYQ4LZ4HV');
+  </script>
+  <script>
+    /* 쿠팡 파트너스 링크 클릭 → GA4 coupang_click 이벤트 */
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      var a = t && t.closest ? t.closest('a[href*="link.coupang.com"]') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var card = a.closest('.pick-card, .card');
+      var titleEl = card ? card.querySelector('.pick-title, .card-title') : null;
+      var noEl = card ? card.querySelector('.card-no') : null;
+      var params = {
+        link_url: a.href,
+        link_text: (titleEl ? titleEl.textContent : (a.textContent || '')).trim().replace(/\s+/g, ' ').slice(0, 100),
+        link_domain: 'link.coupang.com',
+        outbound: true,
+        transport_type: 'beacon'
+      };
+      if (noEl) params.item_no = noEl.textContent.trim();
+      gtag('event', 'coupang_click', params);
+    }, true);
+  </script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
