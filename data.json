@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 31선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-    "updated": "2026-12-22",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 33선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "updated": "2026-12-23",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-22T21:38:57+09:00",
+    "updatedAt": "2026-12-23T08:47:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -25,7 +25,7 @@
         "note": "짧은 꿀팁과 링크"
       }
     ],
-    "sources": "가격·할인율·평점·후기 수는 2026.12.22 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+    "sources": "가격·할인율·평점·후기 수는 2026.12.23 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
     "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
   },
   "categories": [
@@ -999,6 +999,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-folding-floor-table-600.jpg"
+    },
+    {
+      "no": 32,
+      "id": "comet-reversible-microfiber-duvet",
+      "brand": "코멧",
+      "name": "홈 양면 극세사 솔리드 차렵이불",
+      "option": "핑크 · 슈퍼싱글 150×200cm",
+      "fullName": "코멧 홈 양면 극세사 솔리드 차렵이불, 핑크 (슈퍼싱글 150×200cm)",
+      "category": "winter",
+      "categoryLabel": "겨울·난방",
+      "price": 19990,
+      "priceLabel": "19,990원",
+      "priceNote": "정가 47,800원 · 58% 할인 · 양면 극세사 · 솜 일체형 · SS 150×200cm",
+      "originalPrice": 47800,
+      "discountRate": 58,
+      "rating": 4.7,
+      "reviews": 6491,
+      "point": "양면 극세사로 뒤집어 쓰는 겨울 차렵이불, 폴리에스터 100%·솜 일체형, 2만 원 안쪽",
+      "caution": "한겨울 단독으로는 얇아요. 20kg 이상 대용량 세탁기·울코스 권장, 건조기 열건조 금지. 세탁 후 모서리 솜 밀림 사례, 극세사 털·정전기, 2인용은 SS 좁음.",
+      "link": "https://link.coupang.com/a/jHAMyW0jmu",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/2-19990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/2-19990.html",
+      "imageAlt": "코멧 홈 양면 극세사 솔리드 차렵이불, 핑크와 그레이",
+      "date": "2026-12-23",
+      "tags": [
+        "차렵이불",
+        "극세사이불",
+        "겨울이불"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-reversible-microfiber-duvet.jpg"
+    },
+    {
+      "no": 33,
+      "id": "comet-food-waste-bin-4-8l",
+      "brand": "코멧",
+      "name": "음식물 쓰레기통 4.8L",
+      "option": "차콜 · 4.8L · 1개",
+      "fullName": "코멧 음식물 쓰레기통 4.8L, 차콜",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 7990,
+      "priceLabel": "7,990원",
+      "priceNote": "정가 12,900원 · 38% 할인 · 220×220×240mm · PP·실리콘 패킹 · 국내생산",
+      "originalPrice": 12900,
+      "discountRate": 38,
+      "rating": 4.5,
+      "reviews": 12457,
+      "point": "4.8L 3단 분리형(뚜껑+속통+겉통), 실리콘 패킹 밀폐·속통 배수 구멍, 국내생산·역대 최저가 수준",
+      "caution": "뚜껑 네 곳 잠금을 다 잠그지 않고 들면 속통만 들려 물이 쏟아질 수 있어요. 속통 배수 구멍에 찌꺼기 끼면 세척 번거로움, 뚜껑이 뻑뻑할 수 있고 반투명이라 내용물이 보임. 냄새 100% 차단은 아님.",
+      "link": "https://link.coupang.com/a/jHAOuZLG1I",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/7990-48l.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/7990-48l.html",
+      "imageAlt": "코멧 음식물 쓰레기통 4.8L, 차콜",
+      "date": "2026-12-23",
+      "tags": [
+        "음식물쓰레기통",
+        "주방정리",
+        "냄새차단"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-food-waste-bin-4-8l.jpg"
     }
   ]
 }
