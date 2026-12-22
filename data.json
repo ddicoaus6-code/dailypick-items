@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 29선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 31선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-22",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-22T18:52:57+09:00",
+    "updatedAt": "2026-12-22T21:38:57+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -937,6 +937,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-laundry-basket-gray-2pack.jpg"
+    },
+    {
+      "no": 30,
+      "id": "comet-home-3tier-storage-shelf",
+      "brand": "코멧",
+      "name": "홈 3단 수납 선반 화이트",
+      "option": "화이트 · 402×220×645mm",
+      "fullName": "코멧 홈 3단 수납 선반, 화이트",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 9690,
+      "priceLabel": "9,690원",
+      "priceNote": "정가 19,900원 · 약 51% 할인 · 칸당 5kg · 바퀴 4개(잠금 2) · 후크 4개",
+      "originalPrice": 19900,
+      "discountRate": 51,
+      "rating": 4.7,
+      "reviews": 11632,
+      "point": "402×220×645mm 슬림 PP 3단 선반, 칸당 5kg·패턴홀 통풍·360도 바퀴 4개(잠금 2)·후크 4개, 관측 역대 최저가",
+      "caution": "칸 높이 약 27cm라 3L 세제통은 맨 위 칸에만 들어가요. 무거운 걸 올리면 살짝 휘거나 흔들림, 바퀴는 플라스틱이라 뻑뻑하고 잠금해도 밀림, 손잡이 없음.",
+      "link": "https://link.coupang.com/a/jGPNtwql2a",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/3-9690.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/3-9690.html",
+      "imageAlt": "코멧 홈 3단 수납 선반, 화이트",
+      "date": "2026-12-22",
+      "tags": [
+        "수납선반",
+        "틈새선반",
+        "트롤리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-3tier-storage-shelf.jpg"
+    },
+    {
+      "no": 31,
+      "id": "comet-folding-floor-table-600",
+      "brand": "코멧",
+      "name": "홈 다용도 접이식 좌식 600 테이블",
+      "option": "내추럴우드 · 600×400×250mm",
+      "fullName": "코멧 홈 다용도 접이식 좌식 600 테이블, 내추럴우드",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 9330,
+      "priceLabel": "9,330원",
+      "priceNote": "600×400×250mm · MDF 상판(LPM 코팅)·강철 접이식 다리 · 조립 없음",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.4,
+      "reviews": 7233,
+      "point": "600×400×250mm 접이식 좌식 테이블, 조립 없이 펴서 바로 사용, 접으면 폭이 좁아 침대·벽 틈에 보관",
+      "caution": "가벼워서 팔을 대면 살짝 밀리고 20kg 이상 무거운 것은 다리가 휘거나 흔들릴 수 있어요. 높이 조절 없음, 배송 중 모서리 찌그러짐 사례, 2인 식탁으로는 좁음(800 사이즈 권장).",
+      "link": "https://link.coupang.com/a/jGPQcjK7S8",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/600-9330.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/600-9330.html",
+      "imageAlt": "코멧 홈 다용도 접이식 좌식 600 테이블 내추럴우드",
+      "date": "2026-12-22",
+      "tags": [
+        "좌식테이블",
+        "접이식테이블",
+        "베드테이블"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-folding-floor-table-600.jpg"
     }
   ]
 }
