@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 23선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-    "updated": "2026-12-21",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 25선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "updated": "2026-12-22",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-21T18:35:00+09:00",
+    "updatedAt": "2026-12-22T09:05:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -25,7 +25,7 @@
         "note": "짧은 꿀팁과 링크"
       }
     ],
-    "sources": "가격·할인율·평점·후기 수는 2026.12.21 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+    "sources": "가격·할인율·평점·후기 수는 2026.12.22 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
     "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
   },
   "categories": [
@@ -751,6 +751,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-wide-dehumidifier.jpg"
+    },
+    {
+      "no": 24,
+      "id": "comet-modern-drawer-3t",
+      "brand": "코멧",
+      "name": "국내생산 모던 서랍장 3단",
+      "option": "화이트 · 400mm · 3단",
+      "fullName": "코멧 국내생산 모던 서랍장, 화이트, 400mm, 3단",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 18990,
+      "priceLabel": "18,990원",
+      "priceNote": "정가 29,990원 · 40% 할인 · 400×400×약 600mm · 4단 23,990원·5단 28,990원",
+      "originalPrice": 29990,
+      "discountRate": 40,
+      "rating": 4.5,
+      "reviews": 15979,
+      "point": "폭 400mm 국내생산 3단 서랍장, 상품평 1만 5천+·로켓배송·역대 최저가 수준",
+      "caution": "서랍 깊이가 깊지 않아 두꺼운 니트는 한 칸에 적게 들어가요. 완제품 배송이라 받은 날 모서리 파손 확인 필수.",
+      "link": "https://link.coupang.com/a/jFWdh6W9Lw",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/3-18990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/3-18990.html",
+      "imageAlt": "코멧 국내생산 모던 서랍장 화이트 3단",
+      "date": "2026-12-22",
+      "tags": [
+        "서랍장",
+        "수납장",
+        "옷정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-modern-drawer-3t.jpg"
+    },
+    {
+      "no": 25,
+      "id": "comet-vacuum-tumbler-900ml",
+      "brand": "코멧",
+      "name": "진공 스테인리스 텀블러 900ml",
+      "option": "실버 · 900ml · 1세트",
+      "fullName": "코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔, 실버, 900ml, 1세트",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 9690,
+      "priceLabel": "9,690원",
+      "priceNote": "정가 15,400원 · 37% 할인 · 손잡이·뚜껑 2개·스텐 빨대·세척솔 포함",
+      "originalPrice": 15400,
+      "discountRate": 37,
+      "rating": 4.5,
+      "reviews": 20320,
+      "point": "900ml 스테인리스 진공 텀블러에 손잡이·뚜껑 2개·빨대·세척솔까지 9,690원",
+      "caution": "완전 밀폐형이 아니라 가방에 눕히면 샐 수 있어요. 가득 채우면 1kg 이상이라 휴대보다 책상·차량용.",
+      "link": "https://link.coupang.com/a/jFWe4xli9c",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/1l-900ml-9690.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/1l-900ml-9690.html",
+      "imageAlt": "코멧 진공 스테인리스 텀블러 실버 900ml 세트",
+      "date": "2026-12-22",
+      "tags": [
+        "텀블러",
+        "보온병",
+        "대용량텀블러"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-vacuum-tumbler-900ml.jpg"
     }
   ]
 }
