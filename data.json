@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 35선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 37선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-23",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-23T12:40:00+09:00",
+    "updatedAt": "2026-12-23T18:36:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -1123,6 +1123,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-360-handle-duster-starter.jpg"
+    },
+    {
+      "no": 36,
+      "id": "comet-waterproof-mattress-cover",
+      "brand": "코멧",
+      "name": "홈 프리미엄 방수 매트리스 커버",
+      "option": "화이트 · S(100×200×28cm)",
+      "fullName": "코멧 홈 프리미엄 방수 매트리스 커버, 화이트, S(100×200×28cm)",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 6620,
+      "priceLabel": "6,620원",
+      "priceNote": "S(100×200×28cm) · 폴리+폴리우레탄 방수 코팅 · 밴드형 · 로켓배송",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 5.0,
+      "reviews": 97598,
+      "point": "겉면 폴리에스터·이면 폴리우레탄 방수 코팅, 밴딩 처리로 신축성 좋아 한 사람도 씌우기 쉬움. 상품평 9만 개 넘고 최근 3주 평균보다 4% 저렴",
+      "caution": "얇아서 매트리스 로고·무늬가 살짝 비칠 수 있어요. 찬물·중성세제로 약하게 세탁하고 고온 건조기 사용 금지(방수 막 손상). 밴드가 오래 쓰면 헐거워질 수 있고 매트리스보다 큰 사이즈는 윗면이 울어요. 새 원단 냄새는 첫 세탁으로 대부분 빠짐.",
+      "link": "https://link.coupang.com/a/jIhBYDeElU",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/6620.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/6620.html",
+      "imageAlt": "코멧 홈 프리미엄 방수 매트리스 커버, 화이트",
+      "date": "2026-12-23",
+      "tags": [
+        "매트리스커버",
+        "방수매트리스커버",
+        "침대커버"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-waterproof-mattress-cover.jpg"
+    },
+    {
+      "no": 37,
+      "id": "comet-woodball-door-hanger-6hook",
+      "brand": "코멧",
+      "name": "홈 우드볼 도어행거 6구",
+      "option": "혼합색상 · 6구 · 1개",
+      "fullName": "코멧 홈 우드볼 도어행거, 혼합색상, 6구, 1개",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 4500,
+      "priceLabel": "4,500원",
+      "priceNote": "6구 · 36.5×15×4cm · 철제+원목 우드볼 · 2단 구조 · 로켓배송",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 19228,
+      "point": "문 위에 얹기만 하면 되는 2단 6구 도어행거. 녹방지 철제 프레임+원목 우드볼로 겨울 패딩·가방·모자 정리, 45일간 4,500원 유지",
+      "caution": "문 두께 4~4.5cm 이내·문틀 간격 3mm 이상이어야 문이 닫혀요. 고리 철판이 두꺼워 문틀에 딱 맞는 집은 걸릴 수 있고, 달랑거리는 소리에는 양면테이프·못 고정이 필요할 수 있어요. 두꺼운 코트를 여러 벌 걸면 비좁고 문 뒤로 100% 숨겨지지 않음.",
+      "link": "https://link.coupang.com/a/jIhDvCdQNE",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/6-4500.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/6-4500.html",
+      "imageAlt": "코멧 홈 우드볼 도어행거, 혼합색상, 6구",
+      "date": "2026-12-23",
+      "tags": [
+        "도어행거",
+        "문걸이행거",
+        "옷정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-woodball-door-hanger-6hook.jpg"
     }
   ]
 }
