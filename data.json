@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 37선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 39선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-23",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-23T18:36:00+09:00",
+    "updatedAt": "2026-12-23T21:33:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -1185,6 +1185,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-woodball-door-hanger-6hook.jpg"
+    },
+    {
+      "no": 38,
+      "id": "comet-basic-stand-hanger-black",
+      "brand": "코멧",
+      "name": "홈 베이직 스탠드 행거",
+      "option": "블랙 · 105×37×155cm",
+      "fullName": "코멧 홈 베이직 스탠드 행거, 블랙",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 11990,
+      "priceLabel": "11,990원",
+      "priceNote": "블랙 105×37×155cm · 철재(에폭시 분체도장)·2.45kg·최대 20kg · 조립식 · 로켓배송",
+      "originalPrice": 16990,
+      "discountRate": 29,
+      "rating": 5.0,
+      "reviews": 33608,
+      "point": "1단 철제 스탠드 행거. 155cm 높이라 롱코트·롱패딩도 바닥에 안 끌리고, 가로봉 끝 볼과 하단 두 줄 가로봉으로 옷걸이·수납박스까지. 상품평 3만 3천 개로 만 원대 기본 행거 중 후기가 압도적",
+      "caution": "최대 하중 20kg이라 무거운 겨울옷을 몰아 걸면 흔들리거나 휘는 사례가 있어요. 받는 날 볼트 8개·너트 4개부터 세고 녹·찌그러짐을 확인한 뒤 조립하세요. 바퀴 없음, 봉 길이 조절 불가, 선반 없음. 12/17 최저 9,530원까지 내려간 적이 있어 지금 11,990원은 관측 최고가 부근이에요.",
+      "link": "https://link.coupang.com/a/jIum3vPAI0",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/11990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/11990.html",
+      "imageAlt": "코멧 홈 베이직 스탠드 행거, 블랙",
+      "date": "2026-12-23",
+      "tags": [
+        "스탠드행거",
+        "행거",
+        "옷정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-basic-stand-hanger-black.jpg"
+    },
+    {
+      "no": 39,
+      "id": "comet-length-adjustable-dish-rack-m",
+      "brand": "코멧",
+      "name": "홈 길이조절 접시 정리대",
+      "option": "화이트 · M(42.5~72×20×14.5cm)",
+      "fullName": "코멧 홈 길이조절 접시 정리대, 화이트, M(42.5~72×20×14.5cm)",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 4990,
+      "priceLabel": "4,990원",
+      "priceNote": "M(42.5~72×20×14.5cm) · 길이조절 겹침형 2단 · 철제 코팅 · 미끄럼 방지 패드 · 로켓배송",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 5.0,
+      "reviews": 11866,
+      "point": "찬장 가로 길이에 맞춰 42.5~72cm로 늘렸다 줄였다 하는 접시 정리대. 접시를 세워 꺼내기 쉽고 위아래 2단으로 공간 활용. 45일간 4,990원 유지, 상품평 1만 1천 개",
+      "caution": "최소 가로 42.5cm 이상인 찬장에만 들어가요. 배송 중 코팅 벗겨짐·다리 눌림 사례가 있어 받자마자 확인하세요. 두꺼운 접시는 칸이 빡빡하고, 아래 공간의 냄비를 꺼낼 때 위 접시를 전부 빼야 해요. 흰색이라 손때가 잘 보이고 높이 조절은 안 돼요. 흔들리면 케이블타이로 고정하면 안정적.",
+      "link": "https://link.coupang.com/a/jIuosKqiCy",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/4990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/4990.html",
+      "imageAlt": "코멧 홈 길이조절 접시 정리대, 화이트",
+      "date": "2026-12-23",
+      "tags": [
+        "접시정리대",
+        "주방정리",
+        "그릇정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-length-adjustable-dish-rack-m.jpg"
     }
   ]
 }
