@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 33선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 35선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-23",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-23T08:47:00+09:00",
+    "updatedAt": "2026-12-23T12:40:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -1061,6 +1061,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-food-waste-bin-4-8l.jpg"
+    },
+    {
+      "no": 34,
+      "id": "comet-wool-dryer-balls-6p",
+      "brand": "코멧",
+      "name": "홈 건조기 양모 울드라이어볼 6p + 파우치 세트",
+      "option": "화이트 · 6개 + 파우치",
+      "fullName": "코멧 홈 건조기 양모 울드라이어볼 6p + 파우치 세트, 화이트, 1세트",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 7450,
+      "priceLabel": "7,450원",
+      "priceNote": "6개 + 면 파우치 · 양모 100% · 약 1,000회 재사용 · 볼 지름 약 7cm · 로켓배송",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 5015,
+      "point": "양모 100% 볼 6개 + 면 파우치 세트, 건조기 정전기·옷 뭉침을 줄이고 약 1,000회 재사용",
+      "caution": "처음 2~3회는 빨래 없이 단독 건조로 빠지는 털을 털어내야 해요. 첫 사용 후 먼지 필터 청소 필요, 건조 시간 단축 체감은 후기마다 차이. 이불·패딩 등 두꺼운 빨래엔 6개로 부족할 수 있고 양모 냄새·정전기 완전 차단은 아님, 건조기 전용.",
+      "link": "https://link.coupang.com/a/jHRNyvpRrE",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/7-6p-7450.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/7-6p-7450.html",
+      "imageAlt": "코멧 홈 건조기 양모 울드라이어볼 6p + 파우치 세트, 화이트",
+      "date": "2026-12-23",
+      "tags": [
+        "건조기볼",
+        "양모볼",
+        "울드라이어볼"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-wool-dryer-balls-6p.jpg"
+    },
+    {
+      "no": 35,
+      "id": "comet-360-handle-duster-starter",
+      "brand": "코멧",
+      "name": "홈 360도 풍성한 핸들 먼지떨이 스타터팩 + 리필 15p 세트",
+      "option": "화이트 · 핸들 1개 + 리필 15개",
+      "fullName": "코멧 홈 360도 풍성한 핸들 먼지떨이 스타터팩 + 리필 15p 세트, 화이트, 1세트",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 8690,
+      "priceLabel": "8,690원",
+      "priceNote": "핸들 1개 + 리필 15개 · 360도 극세사 먼지 흡착 · 최근 한 달 가격 유지 · 로켓배송",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 3928,
+      "point": "핸들 1개 + 리필 15개 구성, 360도 극세사 패드가 책장·가전 위 먼지를 물기 없이 흡착",
+      "caution": "핸들이 짧아 천장·높은 곳은 의자가 필요하고, 플라스틱 핸들이 약해 조립 시 '달칵' 소리까지 돌려 잠가야 해요. 먼지가 많으면 날릴 수 있고, 리필 분리 시 먼지 날림 주의. 리필 단독 판매 여부는 확인이 필요해요.",
+      "link": "https://link.coupang.com/a/jHRO0x5PJ6",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/360-8690.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/360-8690.html",
+      "imageAlt": "코멧 홈 360도 풍성한 핸들 먼지떨이 스타터팩 + 리필 15p 세트",
+      "date": "2026-12-23",
+      "tags": [
+        "먼지떨이",
+        "먼지털이",
+        "대청소"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-360-handle-duster-starter.jpg"
     }
   ]
 }
