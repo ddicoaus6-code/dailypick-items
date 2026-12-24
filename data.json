@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 43선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 45선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-24",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-24T12:40:00+09:00",
+  "updatedAt": "2026-12-24T19:12:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -1371,6 +1371,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-extra-large-storage-bag-180l.jpg"
+  },
+  {
+   "no": 44,
+   "id": "comet-underound-glass-mug-500ml-2p",
+   "brand": "코멧",
+   "name": "홈 언더라운드 내열유리 머그컵 500ml, 2개",
+   "option": "투명 · 500ml · 2개",
+   "fullName": "코멧 홈 언더라운드 내열유리 머그컵 500ml, 2개",
+   "category": "kitchen",
+   "categoryLabel": "주방·식기",
+   "price": 5590,
+   "priceLabel": "5,590원",
+   "priceNote": "1개당 2,795원 · 500ml · 내열유리 · 바닥이 둥근 언더라운드 · 로켓배송",
+   "originalPrice": 10000,
+   "discountRate": 44,
+   "rating": 4.7,
+   "reviews": 1498,
+   "point": "바닥이 둥글게 이어지는 500ml 대용량 내열유리 머그컵 2개 세트. 뜨거운 차부터 얼음 가득 아이스 음료까지 한 컵으로, 투명 유리라 음료 색이 그대로 보여요. 정가 10,000원에서 44% 내려온 가격",
+   "caution": "유리라 무겁고 떨어뜨리면 깨져요. 500ml를 가득 채우면 묵직하고, 내열유리도 급격한 온도 차(냉동→끓는 물)에는 약해요. 바닥이 둥글어 요철 위에선 흔들릴 수 있어요. 추적 사이트별 평점 4.7~5.0, 관측 최저가 4,990~5,420원.",
+   "link": "https://link.coupang.com/a/jJYihz5g5Y",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/500ml-2-5590.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/500ml-2-5590.html",
+   "imageAlt": "코멧 홈 언더라운드 내열유리 머그컵 500ml, 2개",
+   "date": "2026-12-24",
+   "tags": [
+    "유리머그컵",
+    "내열유리컵",
+    "머그컵"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-underound-glass-mug-500ml-2p.jpg"
+  },
+  {
+   "no": 45,
+   "id": "comet-memory-foam-bath-mat-grey",
+   "brand": "코멧",
+   "name": "홈 메모리폼 발매트, 그레이",
+   "option": "그레이 · 40×60cm · 두께 1.5cm",
+   "fullName": "코멧 홈 메모리폼 발매트, 그레이",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 8920,
+   "priceLabel": "8,920원",
+   "priceNote": "40×60cm · 두께 1.5cm 메모리폼 · 세탁기 사용 가능 · 로켓배송",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 5.0,
+   "reviews": 14082,
+   "point": "발을 푹 감싸는 1.5cm 메모리폼 욕실 발매트. 극세사 겉감에 바닥 미끄럼 방지, 세탁기에 통째로 빨 수 있어요. 상품평 1.4만 개·평점 5.0. 최근 3주 평균 8,802원보다 1% 높은 가격",
+   "caution": "두께 1.5cm라 안쪽으로 여는 욕실 문에 걸릴 수 있어요. 물 흡수력은 규조토만큼 뽀송하지 않고, 메모리폼이 물을 머금으면 속이 늦게 말라요. 세탁 후 내장재가 뭉칠 수 있어 세탁망·울코스로 단독 세탁하고 건조기는 금지. 상품 라벨이 옆으로 튀어나와요. 관측 최저 5,840원(로우차트)·7,250원(타이밍).",
+   "link": "https://link.coupang.com/a/jJYjKLRBS0",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/8920.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/8920.html",
+   "imageAlt": "코멧 홈 메모리폼 발매트, 그레이",
+   "date": "2026-12-24",
+   "tags": [
+    "메모리폼발매트",
+    "욕실발매트",
+    "발매트"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-memory-foam-bath-mat-grey.jpg"
   }
  ]
 }
