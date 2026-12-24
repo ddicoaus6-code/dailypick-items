@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 45선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 47선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-24",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-24T19:12:00+09:00",
+  "updatedAt": "2026-12-24T21:45:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -1433,6 +1433,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-memory-foam-bath-mat-grey.jpg"
+  },
+  {
+   "no": 46,
+   "id": "comet-spray-mop-pad5-cleaner",
+   "brand": "코멧",
+   "name": "스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개",
+   "option": "극세사 패드 5개 + 다용도 클리너 · 헤드 36.5cm · 360ml 물통",
+   "fullName": "코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개",
+   "category": "clean",
+   "categoryLabel": "청소·정리",
+   "price": 9810,
+   "priceLabel": "9,810원",
+   "priceNote": "1개당 9,810원 · 헤드 36.5cm · 약 121.5cm · 360ml 물통 · 극세사 패드 5개 · 로켓배송",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 4.5,
+   "reviews": 43637,
+   "point": "손잡이를 당기면 360ml 물통의 물이 헤드 앞으로 부채꼴로 퍼지는 스프레이 밀대걸레. 36.5cm 와이드 헤드가 360도로 돌아가고, 극세사 패드 5개와 다용도 클리너까지 들어 있어요. 상품평 4.3만 개·평점 4.5, 로우차트 관측 역대 최저가",
+   "caution": "물통이 360ml로 작아 넓은 공간은 중간에 물을 더 채워야 해요. 뜨거운 물은 넣지 말고, 길이 조절이 안 돼요(약 121.5cm 고정). 마감 불량·물통 분리가 뻑뻑하다는 후기가 있고, 패드는 세탁을 반복하면 마모돼요. 타이밍 관측 최저 9,300원(12/1)·평균 10,154원.",
+   "link": "https://link.coupang.com/a/jJ9MM9QaIe",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/9810.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/9810.html",
+   "imageAlt": "코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개",
+   "date": "2026-12-24",
+   "tags": [
+    "스프레이밀대걸레",
+    "물걸레밀대",
+    "밀대걸레"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-spray-mop-pad5-cleaner.jpg"
+  },
+  {
+   "no": 47,
+   "id": "comet-kitchen-cut-paper-foil-50m",
+   "brand": "코멧",
+   "name": "키친 잘라쓰는 종이호일 50m",
+   "option": "30cm×50m · 1롤 · 양면 실리콘 코팅 · 내열 220℃",
+   "fullName": "코멧 키친 잘라쓰는 종이호일, 50m, 1개입, 1개",
+   "category": "kitchen",
+   "categoryLabel": "주방·식기",
+   "price": 4990,
+   "priceLabel": "4,990원",
+   "priceNote": "1m당 100원 · 30cm×50m · 양면 실리콘 코팅 · 내열 220℃ · 무형광 펄프 · 내장 칼날 · 로켓배송",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 5.0,
+   "reviews": 14195,
+   "point": "30cm 폭 50m 롤형 종이호일. 양면 실리콘 코팅에 내열 220℃라 에어프라이어·오븐·전자레인지·프라이팬·찜기에 깔아 써요. 상자가 롤 케이스 겸 컷터라 필요한 만큼 뽑아 톡 끊어 쓰기 편해요. 1m당 100원, 로우차트 관측 역대 최저가",
+   "caution": "두께가 얇은 편이라 기름진 요리는 두 장을 겹쳐 써야 한다는 후기가 많아요. 절취선이 약해 세게 뜯으면 찢어질 수 있고, 재사용은 어려워요. 30cm 폭은 작은 에어프라이어에 클 수 있어요(25cm 옵션 있음). 빈 종이만 넣고 예열 금지, 220℃ 초과·직화·그릴 사용 금지.",
+   "link": "https://link.coupang.com/a/jJ9NUiAk4y",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/50m-4990.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/50m-4990.html",
+   "imageAlt": "코멧 키친 잘라쓰는 종이호일 50m, 30cm x 50m",
+   "date": "2026-12-24",
+   "tags": [
+    "종이호일",
+    "에어프라이어종이호일",
+    "주방꿀템"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-kitchen-cut-paper-foil-50m.jpg"
   }
  ]
 }
