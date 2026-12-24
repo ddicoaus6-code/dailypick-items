@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 39선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-    "updated": "2026-12-23",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 41선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "updated": "2026-12-24",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-23T21:33:00+09:00",
+    "updatedAt": "2026-12-24T09:10:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -25,7 +25,7 @@
         "note": "짧은 꿀팁과 링크"
       }
     ],
-    "sources": "가격·할인율·평점·후기 수는 2026.12.23 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+    "sources": "가격·할인율·평점·후기 수는 2026.12.24 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
     "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
   },
   "categories": [
@@ -1247,6 +1247,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-length-adjustable-dish-rack-m.jpg"
+    },
+    {
+      "no": 40,
+      "id": "comet-bed-sheet-fastener-clips-12p",
+      "brand": "코멧",
+      "name": "홈 침대시트 고정 집게",
+      "option": "화이트 · 12개",
+      "fullName": "코멧 홈 침대시트 고정 집게, 화이트, 12개",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 7690,
+      "priceLabel": "7,690원",
+      "priceNote": "1개당 641원 · 화이트 12개 · 로켓배송 · 45일 최저 5,290원(12/17)",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 19597,
+      "point": "매트리스 모서리에 밴드를 대고 양쪽 금속 집게로 시트를 물려 고정하는 12개입. 길이조절 버클로 토퍼·매트리스 두께에 맞추고, 매트리스 커버·전기매트·소파 커버에도 씁니다. 상품평 약 2만 개",
+      "caution": "집게 입이 좁아 시트를 얇게 접어야 물려요. 몇 달 쓰면 고무줄이 늘어 모서리에서 빠지고, 플라스틱 톱니가 깨질 수 있어요. 혼자 설치하면 번거롭고 집게가 살짝 보여요. 지금은 45일 평균(약 7,400원)보다 조금 비싼 편이에요.",
+      "link": "https://link.coupang.com/a/jJf1LTxGvY",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/12-7690.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/12-7690.html",
+      "imageAlt": "코멧 홈 침대시트 고정 집게, 화이트 12개",
+      "date": "2026-12-24",
+      "tags": [
+        "침대시트고정",
+        "침구정리",
+        "이불정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-bed-sheet-fastener-clips-12p.jpg"
+    },
+    {
+      "no": 41,
+      "id": "comet-strong-adhesive-wall-hook-5p",
+      "brand": "코멧",
+      "name": "홈 강력 벽걸이 후크",
+      "option": "투명 · 5개",
+      "fullName": "코멧 홈 강력 벽걸이 후크, 5개",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 2680,
+      "priceLabel": "2,680원",
+      "priceNote": "1개당 536원 · 투명 PVC · 로켓배송 · 역대 최저가(관측 최고 8,290원)",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 5.0,
+      "reviews": 11658,
+      "point": "매끈한 타일·유리·거울·냉장고 옆면에 붙이는 투명 접착 후크 5개입. 상자 표기 최대 하중 10kg 이하, 부착 후 12시간 뒤 사용 권장. 90일 내내 2,680원 유지한 역대 최저가",
+      "caution": "벽지·무광 페인트·울퉁불퉁한 면에는 붙지 않아요. 후기상 실제로는 2kg 이하 가벼운 물건이 안정적이고, 뗄 때 벽지가 뜯기거나 자국이 남을 수 있어요. 5℃ 이하에서는 쓰지 말고 부착 전 표면을 깨끗이 닦아 말려야 해요.",
+      "link": "https://link.coupang.com/a/jJf26nBXRA",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/5-2680.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/5-2680.html",
+      "imageAlt": "코멧 홈 강력 벽걸이 후크, 투명 5개",
+      "date": "2026-12-24",
+      "tags": [
+        "벽걸이후크",
+        "접착식후크",
+        "무타공후크"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-strong-adhesive-wall-hook-5p.jpg"
     }
   ]
 }
