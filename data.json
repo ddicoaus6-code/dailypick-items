@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 51선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 53선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-25",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-25T12:35:00+09:00",
+    "updatedAt": "2026-12-25T18:45:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -1619,6 +1619,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-mesh-bedding-laundry-bag-xl.jpg"
+    },
+    {
+      "no": 52,
+      "id": "comet-bedding-compression-pack-5p-small",
+      "brand": "코멧",
+      "name": "이불 압축팩, 5개입, 소형 60×80cm",
+      "option": "소형 60×80cm · 5개입 · PET·PE · 청소기 밸브식",
+      "fullName": "코멧 이불 압축팩, 5개입, 1개",
+      "category": "living",
+      "categoryLabel": "생활·수납",
+      "price": 5390,
+      "priceLabel": "5,390원",
+      "priceNote": "한 장당 1,078원 · 정가 9,500원 · 소형 60×80cm 5개입 · 청소기 밸브식(펌프 미포함) · 로켓배송",
+      "originalPrice": 9500,
+      "discountRate": 43,
+      "rating": 4.5,
+      "reviews": 35590,
+      "point": "이불을 넣고 이중 지퍼를 잠근 뒤 밸브에 진공청소기 노즐을 대고 공기를 빼는 60×80cm 소형 압축팩 5개입. 밸브가 2중 잠금 방식이고 청소기 흡입력으로 자동으로 열려요. 한 장당 1,078원꼴, 상품평 3.56만 개·평점 4.5.",
+      "caution": "펌프가 없는 구성이라 진공청소기가 있어야 하고 노즐이 밸브에 맞는지 확인해야 해요. 완전 밀폐되는 진공팩이 아니라 오래 두면 공기가 조금씩 다시 들어올 수 있고, 지퍼 입구가 찢어졌다는 후기도 있어요. 팩 부피의 80% 이상 넣지 말고, 완전히 마른 이불만·모피·가죽·심지 있는 옷은 피해야 해요. 소형 60×80은 퀸 겨울이불엔 빡빡하다는 후기가 있어요. 90일 내내 5,390원 유지(헤이딜)·로우차트 관측 최저 4,700원·최고 6,090원.",
+      "link": "https://link.coupang.com/a/jLBqsuuEg0",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/5-6080-5390.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/5-6080-5390.html",
+      "imageAlt": "코멧 이불 압축팩, 5개입, 1개",
+      "date": "2026-12-25",
+      "tags": [
+        "이불압축팩",
+        "압축팩",
+        "겨울이불정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-bedding-compression-pack-5p-small.jpg"
+    },
+    {
+      "no": 53,
+      "id": "comet-double-zipper-bag-m50-l50",
+      "brand": "코멧",
+      "name": "더블 지퍼백 중형 50매 + 대형 50매",
+      "option": "중형 20×25cm 50매 + 대형 25×30cm 50매 · LDPE · 이중 지퍼",
+      "fullName": "코멧 더블 지퍼백 중형 50매 + 대형 50매",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 9890,
+      "priceLabel": "9,890원",
+      "priceNote": "한 장당 99원 · 정가 11,900원(17% 할인) · 중형 50매+대형 50매 · 이중 지퍼 · 국내 생산 · 로켓배송",
+      "originalPrice": 11900,
+      "discountRate": 17,
+      "rating": 5.0,
+      "reviews": 49599,
+      "point": "중형 20×25cm와 대형 25×30cm가 각 50매씩, 칸막이 상자에 반반 들어 있는 냉장·냉동 겸용 이중 지퍼백. 두 줄 지퍼와 식품용 표시, 국내 생산(GS케미칼) LDPE라 고기 소분·반찬 보관에 많이 써요. 주방용품 베스트 17위(랭킹박스), 평점 5.0·리뷰 약 4만 개.",
+      "caution": "국물·양념이 많은 음식은 눕혀 두면 샐 수 있어 액상 포장은 피하고, 밀봉 상태로 전자레인지 가열은 금지예요. 일회용 권장, 80% 이상 담지 마세요. 상자가 찌그러져 온다는 후기와 중형 몇 장의 지퍼가 잘 안 닫힌다는 후기가 있고, 이케아 지퍼백보다 얇다는 의견도 있어요. 지퍼 색은 랜덤. 12/25 9,890원(최근 30일 유지)·랭킹박스 108일 최저 6,990원·평균 9,837원·바닥가 관측 최저 8,490원(12/13 골드박스).",
+      "link": "https://link.coupang.com/a/jLBrZhQ3gW",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/50-50-9890.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/50-50-9890.html",
+      "imageAlt": "코멧 더블 지퍼백 중형 50매 + 대형 50매",
+      "date": "2026-12-25",
+      "tags": [
+        "지퍼백",
+        "이중지퍼백",
+        "주방정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-double-zipper-bag-m50-l50.jpg"
     }
   ]
 }
