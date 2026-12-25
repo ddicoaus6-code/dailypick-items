@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 47선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-  "updated": "2026-12-24",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 49선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "updated": "2026-12-25",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-24T21:45:00+09:00",
+  "updatedAt": "2026-12-25T09:05:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -25,7 +25,7 @@
     "note": "짧은 꿀팁과 링크"
    }
   ],
-  "sources": "가격·할인율·평점·후기 수는 2026.12.24 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+  "sources": "가격·할인율·평점·후기 수는 2026.12.25 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
   "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
  },
  "categories": [
@@ -1495,6 +1495,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-kitchen-cut-paper-foil-50m.jpg"
+  },
+  {
+   "no": 48,
+   "id": "comet-kitchen-towel-holder-white-2p",
+   "brand": "코멧",
+   "name": "키친 베이직 키친타올걸이",
+   "option": "화이트 · 2개 · 27×1.2×10cm · 철제 · 상부장 거치식",
+   "fullName": "코멧 키친 베이직 키친타올걸이, 화이트, 2개",
+   "category": "kitchen",
+   "categoryLabel": "주방·식기",
+   "price": 3960,
+   "priceLabel": "3,960원",
+   "priceNote": "1개당 1,980원 · 27×1.2×10cm · 철제 · 선반 거치식 · 롤형 전용 · 2개 묶음 · 로켓배송",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 4.5,
+   "reviews": 16744,
+   "point": "철제 봉 두 개가 달린 선반 거치식 키친타올걸이. 선반에 밀어 끼우기만 하면 돼서 못·테이프·공구가 필요 없어요. 27×1.2×10cm 슬림한 사이즈에 화이트 색상이라 흰 상부장과 잘 어울리고, 2개가 한 묶음이라 하나는 키친타올, 하나는 행주나 일회용 수세미 걸이로 나눠 씁니다. 상부장·선반 아래 어디든 걸어 공간을 비울 수 있어요. 상품평 1.67만 개, 평점 4.5.",
+   "caution": "봉이 얇아 두꺼운 키친타올은 살짝 휘거나 기울 수 있고, 세게 당기면 흔들린다는 후기가 있어요. 가운데 구멍이 없는 뽑아쓰기형(티슈형) 키친타올은 못 끼워요(롤형 전용). 선반 두께 2cm 안팎까지만 안정적으로 끼워져 두꺼운 선반엔 안 맞아요. 나사 구멍이 있어 벽 고정도 가능하지만 조이면 안쪽 지지대가 뜬다는 후기도 있었어요. 지금 3,960원은 최근 3주 평균과 같고, 관측 최저는 2,590~3,550원이었어요.",
+   "link": "https://link.coupang.com/a/jKUChOlHa0",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/2-3960.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/2-3960.html",
+   "imageAlt": "코멧 키친 베이직 키친타올걸이, 화이트, 2개",
+   "date": "2026-12-25",
+   "tags": [
+    "키친타올걸이",
+    "주방정리",
+    "싱크대정리"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-kitchen-towel-holder-white-2p.jpg"
+  },
+  {
+   "no": 49,
+   "id": "comet-home-wet-mop-cloth-30x10",
+   "brand": "코멧",
+   "name": "홈 물걸레 청소포 대형 리필 30매 × 10팩",
+   "option": "290×200mm · 50g · 30매×10팩(300매) · 베이킹소다",
+   "fullName": "코멧 홈 물걸레 청소포 대형 리필 30매, 50g, 30개입, 10개",
+   "category": "clean",
+   "categoryLabel": "청소·정리",
+   "price": 10490,
+   "priceLabel": "10,490원",
+   "priceNote": "10매당 350원(한 장 약 35원) · 대형 290×200mm · 50g · 30매×10팩 300매 · 베이킹소다 함유 · 뚜껑형 파우치 · 로켓배송",
+   "originalPrice": 18000,
+   "discountRate": 42,
+   "rating": 4.5,
+   "reviews": 16457,
+   "point": "한 장 뽑아 쓱 닦고 버리는 물걸레 청소포. 대형 290×200mm(A4 크기)에 50g, 엠보싱 원단이라 먼지·발자국·끈적한 자국을 잘 잡아요. 베이킹소다가 들어가 기름기를 닦기 좋고, 30매입 뚜껑형 파우치가 10개(총 300매)라 한 장당 약 35원이에요. 밀대 헤드에 끼워 쓰거나 손으로 쥐고 닦아도 넓게 닦여요. 상품평 1.5만 개 넘게, 평점 4.5.",
+   "caution": "물기가 꽤 남는 편이라 마룻바닥은 마른 걸레로 한 번 더 훑어야 미끄럽지 않아요. 한 장이 아주 두툼하진 않아 기름진 곳은 두 장을 겹쳐 쓰는 게 낫고, 뚜껑을 꼭 닫아 남은 장이 마르지 않게 해야 해요. 밀대 본체·청소기는 포함되지 않은 리필이라 내 밀대 헤드 규격(대형)과 맞는지 확인하세요. 10,490원은 최근 3주 평균과 같고, 골드박스에서 와우 9,690~9,990원까지 내려간 적이 있어요.",
+   "link": "https://link.coupang.com/a/jKUDwR34g0",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/3010-10490.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/3010-10490.html",
+   "imageAlt": "코멧 홈 물걸레 청소포 대형 리필 30매, 30매×10팩",
+   "date": "2026-12-25",
+   "tags": [
+    "물걸레청소포",
+    "청소포",
+    "바닥청소"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-home-wet-mop-cloth-30x10.jpg"
   }
  ]
 }
