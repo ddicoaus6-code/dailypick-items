@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 55선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-    "updated": "2026-12-25",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 57선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "updated": "2026-12-26",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-25T21:40:00+09:00",
+    "updatedAt": "2026-12-26T09:10:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -25,7 +25,7 @@
         "note": "짧은 꿀팁과 링크"
       }
     ],
-    "sources": "가격·할인율·평점·후기 수는 2026.12.25 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+    "sources": "가격·할인율·평점·후기 수는 2026.12.26 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
     "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
   },
   "categories": [
@@ -1743,6 +1743,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-adhesive-bathroom-shelf.jpg"
+    },
+    {
+      "no": 56,
+      "id": "comet-tension-rod-cleaning-brush-set-5p",
+      "brand": "코멧",
+      "name": "홈 국내생산 압축봉 청소솔 세트 5종",
+      "option": "압축봉+고정홀더 2개+S고리 3개+바닥솔·틈새솔·미니 스퀴지 · 혼합색상",
+      "fullName": "코멧 홈 국내생산 압축봉 청소솔 세트 5종, 혼합색상, 1세트",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 7990,
+      "priceLabel": "7,990원",
+      "priceNote": "정가 8,890원(10% 할인) · 압축봉+고정홀더 2개+S고리 3개+바닥솔·틈새솔·미니 스퀴지 · 국내생산 · 로켓배송",
+      "originalPrice": 8890,
+      "discountRate": 10,
+      "rating": 4.5,
+      "reviews": 745,
+      "point": "변기 옆 틈에 압축봉을 걸어 청소도구를 공중에 매다는 5종 세트. 고정홀더 2개와 S고리 3개, 바닥 청소솔·틈새솔·미니 스퀴지가 들어 있어요. 올 화이트라 욕실에 걸어 둬도 깔끔하고, 평점 4.5·리뷰 745개에 관측 역대 최저가 7,990원이에요.",
+      "caution": "고정홀더가 양면테이프라 한 번 붙이면 다시 떼기 어려워 수평을 잘 맞춰야 해요. 압축봉 길이에 맞는 틈이 필요하고 사선 벽면·곡면에는 고정이 어려워요. 세트에 변기솔은 없고, 압축봉 하중은 상품 정보에 표시돼 있지 않아요. 로우차트 역대 최저 7,990원·최고 12,090원·최근 3주 평균 8,590원, 12/20 900원 인하.",
+      "link": "https://link.coupang.com/a/jMz292DhXU",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/5-7990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/5-7990.html",
+      "imageAlt": "코멧 홈 국내생산 압축봉 청소솔 세트 5종, 혼합색상, 1세트",
+      "date": "2026-12-26",
+      "tags": [
+        "압축봉청소솔",
+        "욕실청소솔",
+        "화장실청소용품"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-tension-rod-cleaning-brush-set-5p.jpg"
+    },
+    {
+      "no": 57,
+      "id": "comet-kitchen-silicone-utensil-4p",
+      "brand": "코멧",
+      "name": "키친 실리콘 조리도구 4p 세트",
+      "option": "뒤집개·국자·볶음스푼·주걱 4종 · 일체형 실리콘 · 그레이",
+      "fullName": "코멧 키친 실리콘 조리도구 4p 세트, 1개",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 8920,
+      "priceLabel": "8,920원",
+      "priceNote": "정가 9,990원(11% 할인) · 뒤집개·국자·볶음스푼·주걱 4종 · 일체형 실리콘 · 걸이 구멍 · 로켓배송",
+      "originalPrice": 9990,
+      "discountRate": 11,
+      "rating": 4.5,
+      "reviews": 1638,
+      "point": "뒤집개·국자·볶음스푼·주걱을 한 번에 맞추는 실리콘 4종 세트. 손잡이까지 실리콘 일체형이라 팬을 긁지 않고 양념이 낄 이음매가 없어요. 그레이 색으로 통일돼 있고 손잡이 끝에 걸이 구멍이 있어요. 평점 4.5·리뷰 1,638개, 관측 역대 최저가 8,920원.",
+      "caution": "실리콘 특성상 물얼룩이 남기 쉽고 카레·김치국물 같은 진한 양념은 색이 배일 수 있어요. 전부 실리콘 일체형이라 뜨거운 팬에 오래 두면 손잡이까지 열이 올 수 있고, 직화·고온에 오래 대면 변형될 수 있어요. 두꺼운 고기를 뒤집을 때는 살짝 휘고, 집게·채망은 없어요. 로우차트 역대 최저 8,920원·최고 18,890원·3주 평균 9,804원, 12/20 1,420원 인하.",
+      "link": "https://link.coupang.com/a/jMz4E4rdnw",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/4p-8920.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/4p-8920.html",
+      "imageAlt": "코멧 키친 실리콘 조리도구 4p 세트, 1개",
+      "date": "2026-12-26",
+      "tags": [
+        "실리콘조리도구",
+        "실리콘주걱",
+        "주방조리도구"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-kitchen-silicone-utensil-4p.jpg"
     }
   ]
 }
