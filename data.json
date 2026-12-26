@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 57선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 59선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-26",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-26T09:10:00+09:00",
+    "updatedAt": "2026-12-26T12:45:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -1805,6 +1805,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-kitchen-silicone-utensil-4p.jpg"
+    },
+    {
+      "no": 58,
+      "id": "comet-kitchen-high-density-sponge-40p",
+      "brand": "코멧",
+      "name": "키친 고밀도 스펀지 수세미 40개입",
+      "option": "40개입 한 팩 · 거친 면+부드러운 면 양면 · 회색·흰색",
+      "fullName": "코멧 키친 고밀도 스펀지 수세미, 40개입, 1개",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 7370,
+      "priceLabel": "7,370원",
+      "priceNote": "개당 184원 · 40개입 · 거친 면+부드러운 면 양면 · 로켓배송",
+      "originalPrice": 0,
+      "discountRate": 0,
+      "rating": 4.5,
+      "reviews": 1891,
+      "point": "회색·흰색 두 톤의 양면 고밀도 스펀지 수세미 40개입. 거친 면과 부드러운 스펀지 면 사이에 도톰한 흰 스펀지가 들어 거품이 잘 나요. 40개라 한 개당 184원꼴이어서 자주 바꿔 쓰기 좋고, 평점 4.5·리뷰 1,891개에 관측 역대 최저가 7,370원이에요.",
+      "caution": "거친 면이 처음엔 뻣뻣하게 느껴질 수 있고, 스펀지라 물빠짐이 느려 꾹 짜서 말려야 냄새가 덜 배요. 코팅 팬·유리컵에는 부드러운 면만 쓰세요. 40개라 보관할 부피가 있고 스펀지 조직이 조금씩 부스러질 수 있어요. 로우차트 역대 최저 7,370원·최고 11,210원·최근 3주 평균 7,370원, 12/23 7,490→7,370원 인하.",
+      "link": "https://link.coupang.com/a/jMQ5zyldlc",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/40-7370.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/40-7370.html",
+      "imageAlt": "코멧 키친 고밀도 스펀지 수세미, 40개입, 1개",
+      "date": "2026-12-26",
+      "tags": [
+        "고밀도스펀지수세미",
+        "수세미",
+        "주방수세미"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-kitchen-high-density-sponge-40p.jpg"
+    },
+    {
+      "no": 59,
+      "id": "comet-home-touch-trash-can-10l-grey",
+      "brand": "코멧",
+      "name": "홈 터치 휴지통 10L 그레이",
+      "option": "10L · 그레이 · 15.5×21×33cm · PP · 국내생산",
+      "fullName": "코멧 홈 터치 휴지통 10L, 그레이, 1개",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 5580,
+      "priceLabel": "5,580원",
+      "priceNote": "정가 10,000원(44% 할인) · 10L · PUSH 버튼 터치식 · 그레이/화이트 동일가 · 로켓배송",
+      "originalPrice": 10000,
+      "discountRate": 44,
+      "rating": 4.5,
+      "reviews": 14564,
+      "point": "변기 옆 좁은 틈에 쏙 들어가는 높고 슬림한 10L 터치 휴지통. 뚜껑 위 PUSH 버튼을 톡 누르면 열고 다시 누르면 닫혀요. 뚜껑이 내용물을 가려 주고, 종량제 10L 봉투가 딱 맞게 들어가요. 평점 4.5·리뷰 14,564개, 최근 90일 최저가 5,580원이에요.",
+      "caution": "완전 밀폐형은 아니라 안에 냄새가 남고 여름엔 플라스틱에 냄새가 배니 한 달에 한 번 씻어 말리세요. 봉투 고정 띠가 없어 비닐이 살짝 보이고, 뚜껑이 몸통에 빡빡하게 끼워져요. 10L 종량제 봉투가 딱 맞아 가득 채우면 무거우니 12L 재사용 봉투를 쓰거나 종량제 봉투에 옮겨 담으세요. 로우차트 최근 3주 평균 5,580원·관측 최저 4,230원, 헤이딜 3개월 최저 5,580원·평균 5,628원.",
+      "link": "https://link.coupang.com/a/jMQ6YABQIu",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/10l-5580.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/10l-5580.html",
+      "imageAlt": "코멧 홈 터치 휴지통 10L, 그레이, 1개",
+      "date": "2026-12-26",
+      "tags": [
+        "욕실휴지통",
+        "터치휴지통",
+        "휴지통"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-touch-trash-can-10l-grey.jpg"
     }
   ]
 }
