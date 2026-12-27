@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 65선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 67선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-27",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-27T19:05:00+09:00",
+  "updatedAt": "2026-12-27T21:35:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -2053,6 +2053,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-3step-water-pressure-shower-head-silver.jpg"
+  },
+  {
+   "no": 66,
+   "id": "comet-home-furniture-moving-slider-16p",
+   "brand": "코멧",
+   "name": "홈 가구이동 슬라이더 16p",
+   "option": "25mm · 1개 · 16개입 · 원형 패드",
+   "fullName": "코멧 홈 가구이동 슬라이더 16p, 1개",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 3470,
+   "priceLabel": "3,470원",
+   "priceNote": "로켓배송 · 역대 최저 · 지름 25mm 원형 패드 16개입 · 가구 다리 부착형 · 2개 6,730원 · 3개 9,880원",
+   "originalPrice": 4560,
+   "discountRate": 24,
+   "rating": 4.5,
+   "reviews": 2308,
+   "point": "가구 다리 밑에 붙여 바닥 긁힘과 끄는 소리 없이 미는 원형 슬라이더 패드 16개입. 장판·마루·타일처럼 단단한 바닥에서 제 역할을 해요. 평점 4.5·리뷰 2,308개, 로우차트 관측 역대 최저가 3,470원이에요.",
+   "caution": "카펫·러그·푹신한 매트에서는 효과가 거의 없어요. 붙이기 전 다리 밑면 먼지를 닦고 말려야 접착력이 유지되고, 무거운 가구는 다리마다 붙이고 조금씩 나눠 미세요. 접착 패드는 소모품이라 자주 옮기면 떨어질 수 있고, 잘 미끄러지는 만큼 아이·반려동물이 밀지 않게 주의하세요. 로우차트 최저 3,470원·최고 4,890원·최근 3주 평균 3,470원.",
+   "link": "https://link.coupang.com/a/jO8rQOdXye",
+   "blog": "",
+   "blogUrl": "",
+   "imageAlt": "코멧 홈 가구이동 슬라이더 16p, 1개",
+   "date": "2026-12-27",
+   "tags": [
+    "가구이동슬라이더",
+    "가구슬라이더",
+    "이사준비"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-home-furniture-moving-slider-16p.jpg"
+  },
+  {
+   "no": 67,
+   "id": "comet-pocket-hand-warmer-hotpack-150g-20",
+   "brand": "코멧",
+   "name": "포켓형 손난로 핫팩 150g, 20개",
+   "option": "150g · 20개입 · 일회용 포켓형",
+   "fullName": "코멧 포켓형 손난로 핫팩 150g, 20개",
+   "category": "winter",
+   "categoryLabel": "겨울·난방",
+   "price": 7990,
+   "priceLabel": "7,990원",
+   "priceNote": "로켓배송 · 역대 최저 · 1개당 400원 · 최고 약 70℃ · 약 18시간 이하 · 10개 5,090원 · 30개 10,790원",
+   "originalPrice": 9870,
+   "discountRate": 19,
+   "rating": 4.5,
+   "reviews": 2126,
+   "point": "개봉 후 흔들어 주머니·장갑에 넣어 쓰는 150g 일회용 포켓형 핫팩 20개. 최고온도 약 70℃, 지속시간 약 18시간 이하 표기예요. 평점 4.5·리뷰 2,126개, 로우차트 관측 역대 최저가 7,990원이에요.",
+   "caution": "최고 약 70℃라 맨살에 직접 대지 말고 주머니·장갑 안쪽에 넣어 쓰세요. 잠자리 사용 금지, 어린이·반려동물이 뜯지 않게 보관하세요. 개봉하면 멈추기 어려운 일회용이고 지속시간은 '약 18시간 이하' 표기예요. 20개 대용량이라 남으면 직사광선·습기 피해 보관하고 유효기간을 확인하세요. 로우차트 최저 7,990원·최고 9,870원·3주 평균 9,064원.",
+   "link": "https://link.coupang.com/a/jO8tfGdXvE",
+   "blog": "",
+   "blogUrl": "",
+   "imageAlt": "코멧 포켓형 손난로 핫팩 150g, 20개",
+   "date": "2026-12-27",
+   "tags": [
+    "핫팩추천",
+    "손난로핫팩",
+    "겨울손난로"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-pocket-hand-warmer-hotpack-150g-20.jpg"
   }
  ]
 }
