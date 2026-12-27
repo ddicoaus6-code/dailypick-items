@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 63선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 65선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-27",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-27T12:52:00+09:00",
+  "updatedAt": "2026-12-27T19:05:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -1991,6 +1991,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-bathroom-toilet-floor-brush-set.jpg"
+  },
+  {
+   "no": 64,
+   "id": "comet-tpu-double-sided-hanging-cutting-board-iceblue",
+   "brand": "코멧",
+   "name": "홈 BPA FREE TPU 걸이형 양면 도마",
+   "option": "아이스블루 · 345×235×3.3mm · 국내생산 · BPA FREE · 양면 · 걸이형",
+   "fullName": "코멧 홈 BPA FREE TPU 걸이형 양면 도마, 아이스블루, 1개",
+   "category": "kitchen",
+   "categoryLabel": "주방·식기",
+   "price": 7990,
+   "priceLabel": "7,990원",
+   "priceNote": "로켓배송 · 역대 최저 · 345×235×3.3mm · TPU · 국내생산 · BPA FREE · 양면 사용 · 걸이 구멍 · 테두리 홈",
+   "originalPrice": 8440,
+   "discountRate": 0,
+   "rating": 5.0,
+   "reviews": 4223,
+   "point": "얇고 살짝 휘어지는 국내생산 TPU 양면 도마. 345×235×3.3mm에 걸이 구멍과 테두리 홈이 있어 물기를 걸어 말리기 좋고, 한쪽은 채소·다른 쪽은 고기용으로 나눠 쓸 수 있어요. 평점 5.0·리뷰 4,223개, 로우차트 관측 역대 최저가 7,990원이에요.",
+   "caution": "345×235mm라 1~2인 가구에는 맞지만 여러 재료를 한꺼번에 썰기에는 작아요. 식기세척기·전자레인지 사용 금지, 장시간 열탕 소독 시 변형 우려, 철수세미 등 강한 연마제 금지. 오래 쓰면 칼집이 생기고(사흘 만에 하얀 칼자국 사례), 가볍고 유연해 칼질 시 살짝 밀릴 수 있어 행주를 깔고 쓰면 안정적이에요. TPU 특성상 잔류세제가 남기 쉬워 꼼꼼히 헹궈 완전히 말려야 해요. 로우차트 최저 7,990원·최고 8,440원·최근 3주 평균 7,990원.",
+   "link": "https://link.coupang.com/a/jOVJE4zErY",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/tpu-7990.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/tpu-7990.html",
+   "imageAlt": "코멧 홈 BPA FREE TPU 걸이형 양면 도마, 아이스블루, 1개",
+   "date": "2026-12-27",
+   "tags": [
+    "도마",
+    "TPU도마",
+    "양면도마"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-tpu-double-sided-hanging-cutting-board-iceblue.jpg"
+  },
+  {
+   "no": 65,
+   "id": "comet-3step-water-pressure-shower-head-silver",
+   "brand": "코멧",
+   "name": "홈 3단 수압조절 절수 샤워기 헤드 실버",
+   "option": "DSM-1361 · 1개 · 길이 26cm · 지름 8.5cm · 192g · 3단 분사 · STOP 버튼 · 360도 회전",
+   "fullName": "코멧 홈 3단 수압조절 절수 샤워기 헤드 실버, 1개",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 5980,
+   "priceLabel": "5,980원",
+   "priceNote": "로켓배송 · 역대 최저 · 옆 버튼 3단 분사 · 손잡이 STOP 원터치 절수 · 360도 회전 · ABS+스테인리스 304 · 192g",
+   "originalPrice": 8890,
+   "discountRate": 0,
+   "rating": 4.5,
+   "reviews": 23881,
+   "point": "옆 버튼으로 집중·샤워·집중샤워 3단 분사를 바꾸고 손잡이 STOP 버튼으로 물을 잠깐 멈출 수 있는 샤워기 헤드. 360도 회전에 기존 호스에 고무링만 끼워 돌려 끼우면 돼요. 평점 4.5·리뷰 23,881개, 로우차트 관측 역대 최저가 5,980원이에요.",
+   "caution": "수압 체감은 집마다 달라 수압이 약한 집은 기대만큼 안 나올 수 있어요. 강한 집중분사는 얼굴·민감한 피부에 자극적일 수 있고, 192g으로 다른 헤드보다 무겁다고 느낄 수 있으며 연결 부위가 가끔 느슨해질 수 있어요. 호스 규격 확인·고무링 필수·테프론 테이프 사용 금지. 헤드 단품(호스·수전 별도)이고 필터 내장 제품은 아니며, 살수판 물때를 가끔 청소해 주세요. 로우차트 최저 5,980원·최고 8,890원·최근 3주 평균 5,980원.",
+   "link": "https://link.coupang.com/a/jOVSe6Svwy",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/3-5980.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/3-5980.html",
+   "imageAlt": "코멧 홈 3단 수압조절 절수 샤워기 헤드 실버, 1개",
+   "date": "2026-12-27",
+   "tags": [
+    "샤워기헤드",
+    "절수샤워기",
+    "수압조절"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-3step-water-pressure-shower-head-silver.jpg"
   }
  ]
 }
