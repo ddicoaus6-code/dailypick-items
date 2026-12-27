@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 61선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 63선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-27",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-27T08:55:00+09:00",
+  "updatedAt": "2026-12-27T12:52:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -1929,6 +1929,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-home-folding-slipper-rack-4tier-white.jpg"
+  },
+  {
+   "no": 62,
+   "id": "comet-3d-memory-foam-cervical-pillow-cover",
+   "brand": "코멧",
+   "name": "홈 3D 메모리폼 경추베개 + 커버 세트",
+   "option": "57×30×10cm · C자형 경추 지지 · 메모리폼 · 커버 분리형 · 1개",
+   "fullName": "코멧 홈 3D 메모리폼 경추베개 + 커버 세트, 1개",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 12200,
+   "priceLabel": "12,200원",
+   "priceNote": "로켓배송 · 역대 최저 · 57×30×10cm · C자형 · 겉감 폴리에스터 100% · 충전재 메모리폼 · 지퍼 분리 세탁",
+   "originalPrice": 27950,
+   "discountRate": 0,
+   "rating": 4.5,
+   "reviews": 7466,
+   "point": "목이 닿는 앞쪽이 볼록하게 올라온 C자형 메모리폼 경추베개. 57×30×10cm에 겉커버와 속커버가 함께 오고, 겉커버는 지퍼로 열어 분리 세탁할 수 있어요. 평점 4.5·리뷰 7,466개, 로우차트 관측 역대 최저가 12,200원이에요.",
+   "caution": "개봉 직후 메모리폼 특유의 냄새가 날 수 있어 하루 정도 환기 후 쓰는 게 좋아요. 푹신한 솜 베개에 익숙하면 단단하게 느껴져 2~3일 적응 기간이 필요하고, 키가 크거나 어깨가 넓으면 10cm 높이가 낮게 느낄 수 있어요. 통기성이 아주 좋지는 않아 여름엔 덥게 느껴질 수 있고, 실밥·마감이 아쉬운 개체나 포장 눌림 사례도 있었어요. 충전재(메모리폼)는 세탁 불가, 겉커버만 세탁하세요. 로우차트 최저 12,200원·최고 27,950원·최근 3주 평균 12,200원.",
+   "link": "https://link.coupang.com/a/jOv3b6aBOK",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/3d-12200.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/3d-12200.html",
+   "imageAlt": "코멧 홈 3D 메모리폼 경추베개 + 커버 세트, 1개",
+   "date": "2026-12-27",
+   "tags": [
+    "경추베개",
+    "목베개",
+    "메모리폼베개"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-3d-memory-foam-cervical-pillow-cover.jpg"
+  },
+  {
+   "no": 63,
+   "id": "comet-bathroom-toilet-floor-brush-set",
+   "brand": "코멧",
+   "name": "홈 욕실 변기솔 + 바닥솔 세트",
+   "option": "긴 손잡이 변기솔 + 짧은 손잡이 바닥솔 · 크림빛 아이보리 · 1세트",
+   "fullName": "코멧 홈 욕실 변기솔 + 바닥솔 세트, 1개",
+   "category": "clean",
+   "categoryLabel": "청소·정리",
+   "price": 5120,
+   "priceLabel": "5,120원",
+   "priceNote": "로켓배송 · 긴 손잡이 변기솔 + 짧은 손잡이 바닥솔 2종 세트 · 30일 내내 5,120원 유지",
+   "originalPrice": 0,
+   "discountRate": 0,
+   "rating": 4.5,
+   "reviews": 2093,
+   "point": "긴 손잡이 변기솔과 짧은 손잡이 바닥솔이 한 세트로 들어 있는 욕실 청소 입문용 세트. 손잡이 끝 걸이 구멍으로 후크에 걸어 보관할 수 있어요. 평점 4.5·리뷰 2,093개, 30일 내내 5,120원이에요.",
+   "caution": "전용 거치대(홀더)는 세트에 없어요. 가성비 입문 세트라 솔이 아주 강력하진 않고, 묵은 물때는 세정제와 함께 여러 번 문질러야 해요. 바닥솔은 손잡이가 짧아 허리를 굽혀 닦아야 하고요. 쓴 뒤에는 헹궈 말려야 냄새·물때가 덜 끼고, 솔 사이에 머리카락이 끼니 가끔 빗어내 주세요. 로우차트 최근 3주 평균 5,120원·최고 8,920원, 4UPrice 30일 내내 5,120원.",
+   "link": "https://link.coupang.com/a/jOv7fcsb48",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/5120.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/5120.html",
+   "imageAlt": "코멧 홈 욕실 변기솔 + 바닥솔 세트, 1개",
+   "date": "2026-12-27",
+   "tags": [
+    "변기솔",
+    "바닥솔",
+    "욕실청소"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-bathroom-toilet-floor-brush-set.jpg"
   }
  ]
 }
