@@ -72,6 +72,15 @@
     var sDisc = $('#statDiscount'); if (sDisc) sDisc.textContent = maxDiscount;
     var sLow = $('#statLowest'); if (sLow) sLow.textContent = Number(lowest).toLocaleString('ko-KR');
     var sRev = $('#statReviews'); if (sRev) sRev.textContent = totalMan + '만';
+    /* keep static copy counts/dates in sync with data.json */
+    $$('[data-total]').forEach(function (el) { el.textContent = items.length; });
+    $$('[data-reviews]').forEach(function (el) { el.textContent = formatReviews(totalReviews); });
+    var issueEl = $('#heroIssueDate');
+    if (issueEl && site.updated) {
+      var ud = String(site.updated).split('-');
+      var wd = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'][new Date(Date.UTC(+ud[0], +ud[1] - 1, +ud[2])).getUTCDay()];
+      issueEl.textContent = dateDot(site.updated) + ' ' + wd;
+    }
 
     /* quick categories */
     var quick = $('#quickCats');
