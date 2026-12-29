@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 77선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 79선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-29",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-29T12:55:00+09:00",
+    "updatedAt": "2026-12-29T18:59:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -2425,6 +2425,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-home-non-slip-pants-hanger-30.jpg"
+    },
+    {
+      "no": 78,
+      "id": "comet-home-round-handle-folding-stool-white",
+      "brand": "코멧",
+      "name": "홈 원형 손잡이 접이식 스툴, 화이트, 1개",
+      "option": "화이트 · 1개 · 300×300×460mm(접으면 700mm) · PP+강재 X자 프레임 · 최대 80kg · 손잡이 구멍",
+      "fullName": "코멧 홈 원형 손잡이 접이식 스툴, 화이트, 1개",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 7980,
+      "priceLabel": "7,980원",
+      "priceNote": "로켓배송 · 최대적립 399원 · 300×300×460mm(접으면 700mm) · PP+강재 X자 · 최대 80kg · 평점 4.5 · 리뷰 3,315",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 3315,
+      "point": "현관에서 신발 신을 때 꺼내 앉기 좋은 원형 손잡이 접이식 스툴. 300×300×460mm에 PP 상판·강재 X자 프레임, 접으면 700mm로 얇아져 문 뒤나 틈새에 세워 둘 수 있어요. 평점 4.5·리뷰 3,315개, 7,980원은 3주 평균과 같은 수준.",
+      "caution": "상판이 단단한 플라스틱이라 오래 앉으면 엉덩이가 아프고, 하중이 80kg이라 성인이 올라서는 발판으로는 부족해요. 흰색 플라스틱 특성상 변색 가능성이 있고, 접을 때 고리를 당겨야 다리가 벌어지지 않아요. 로우차트 최저 6,830원·최고 10,780원·3주 평균 7,980원, 블랙 동일가·2개 15,480원.",
+      "link": "https://link.coupang.com/a/jSfjXCgi0y",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/7980.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/7980.html",
+      "imageAlt": "코멧 홈 원형 손잡이 접이식 스툴, 화이트, 1개",
+      "date": "2026-12-29",
+      "tags": [
+        "접이식스툴",
+        "보조의자",
+        "현관의자"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-round-handle-folding-stool-white.jpg"
+    },
+    {
+      "no": 79,
+      "id": "comet-squeegee-white",
+      "brand": "코멧",
+      "name": "물기제거기, 1개",
+      "option": "화이트 · 1개 · 260×250×50mm · 날 245mm · 66g · TPE 고무 날+ABS · 걸이 구멍",
+      "fullName": "코멧 물기제거기, 1개",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 4820,
+      "priceLabel": "4,820원",
+      "priceNote": "로켓배송 · 최대적립 241원 · 날 245mm · 66g · TPE 고무 날 · 평점 4.5 · 리뷰 9,099",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 9099,
+      "point": "샤워 후 거울·샤워부스 유리의 물기를 한 번에 쓸어내는 핸디형 물기제거기. 날 245mm TPE 고무, 무게 66g으로 가볍고 끝 구멍에 걸어 보관할 수 있어요. 평점 4.5·리뷰 9,099개, 노써치 14개 제품 중 5위.",
+      "caution": "거친 타일에서는 드르륵 소리가 나고 얇은 TPE 날이 마모·찢어지기 쉬워 유리·거울·벽 타일 위주로 쓰는 게 좋아요. 넓은 면적엔 작아 오래 걸리고 몸체 홈에 물이 고인다는 평가도 있어요. 로우차트 최저 2,870원·최고 5,390원·3주 평균 4,403원보다 9% 비쌈, 2개 9,350원·3개 13,730원.",
+      "link": "https://link.coupang.com/a/jSflq1un5o",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/1-4820.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/1-4820.html",
+      "imageAlt": "코멧 물기제거기, 1개",
+      "date": "2026-12-29",
+      "tags": [
+        "물기제거기",
+        "욕실청소",
+        "물때제거"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-squeegee-white.jpg"
     }
   ]
 }
