@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 79선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 81선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-29",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-29T18:59:00+09:00",
+    "updatedAt": "2026-12-29T21:25:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -2487,6 +2487,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-squeegee-white.jpg"
+    },
+    {
+      "no": 80,
+      "id": "comet-one-touch-warming-tent-single",
+      "brand": "코멧",
+      "name": "원터치 난방텐트 + 보관가방, 싱글(1~2인)",
+      "option": "싱글(1~2인) · 그레이/핑크/민트 · 145×200×높이 120cm · 원터치 · 보관가방",
+      "fullName": "코멧 원터치 난방텐트 + 보관가방, 싱글(1~2인)",
+      "category": "winter",
+      "categoryLabel": "겨울·난방",
+      "price": 19990,
+      "priceLabel": "19,990원",
+      "priceNote": "로켓배송 · 싱글(1~2인) 19,990원(헤이딜 12/29 90일 최저)·더블 23,490원·킹 29,990원 · 145×200×높이 120cm · 평점 4.6 · 리뷰 9,081",
+      "originalPrice": 29900,
+      "discountRate": null,
+      "rating": 4.6,
+      "reviews": 9081,
+      "point": "침대 위에 통째로 씌워 잠자리만 따뜻하게 감싸는 원터치 난방텐트. 싱글 145×200×높이 120cm, 폴대가 붙어 있어 꺼내 펼치면 끝이고 야광 지퍼·상단 통풍구·내부 포켓·천장 고리·보관가방이 있어요. 평점 4.6·리뷰 9,081개, 19,990원은 최근 90일 최저가.",
+      "caution": "바스락거리는 소리와 새 제품 비닐 냄새, 텐트 안 건조함과 구김 후기가 있어요. 싱글은 2명이 누우면 빡빡하고 세로 200cm라 키 큰 사람은 머리가 닿을 수 있어요. 화기 난방은 절대 금지, 지퍼는 천을 잡고 여닫아야 해요. 로우차트 최저 19,890원·최고 27,990원·3주 평균 22,459원보다 7% 저렴.",
+      "link": "https://link.coupang.com/a/jSshbyPJcG",
+      "blog": "",
+      "blogUrl": "",
+      "imageAlt": "코멧 원터치 난방텐트 + 보관가방, 싱글(1~2인)",
+      "date": "2026-12-29",
+      "tags": [
+        "난방텐트",
+        "원터치난방텐트",
+        "겨울난방텐트"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-one-touch-warming-tent-single.jpg"
+    },
+    {
+      "no": 81,
+      "id": "comet-home-silicone-oven-mitts-gray-2p",
+      "brand": "코멧",
+      "name": "홈 실리콘 오븐 장갑 2개입, 그레이, 1세트",
+      "option": "그레이 · 2개입 1세트 · 280×180mm · 실리콘+천",
+      "fullName": "코멧 홈 실리콘 오븐 장갑 2개입, 그레이, 1세트",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 8360,
+      "priceLabel": "8,360원",
+      "priceNote": "로켓배송 · 최대적립 418원 · 280×180mm · 벌집 무늬 실리콘+천 · 평점 5.0 · 리뷰 1,885 · 로우차트 역대 최저",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 5.0,
+      "reviews": 1885,
+      "point": "겉을 벌집 무늬 실리콘으로 감싼 벙어리형 오븐 장갑 2개입 세트. 280×180mm, 왼손·오른손 구분 없이 끼고 냄비·찜기·오븐팬을 양손으로 옮기기 좋아요. 물에 헹구면 기름때가 잘 닦여요. 평점 5.0·리뷰 1,885개, 8,360원은 역대 최저가.",
+      "caution": "엄지만 분리된 벙어리형이라 정교한 손가락 작업은 어렵고 사이즈가 넉넉해 손이 작으면 헛돌아요. 젖은 상태면 열이 통하니 마른 채로 쓰고, 가스 불꽃에 오래 닿으면 변형될 수 있어요. 로우차트 최저 8,360원·최고 17,580원·3주 평균 8,360원.",
+      "link": "https://link.coupang.com/a/jSsie10KUC",
+      "blog": "",
+      "blogUrl": "",
+      "imageAlt": "코멧 홈 실리콘 오븐 장갑 2개입, 그레이, 1세트",
+      "date": "2026-12-29",
+      "tags": [
+        "실리콘오븐장갑",
+        "오븐장갑추천",
+        "주방장갑"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-silicone-oven-mitts-gray-2p.jpg"
     }
   ]
 }
