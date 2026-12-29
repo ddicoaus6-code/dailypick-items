@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 73선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-    "updated": "2026-12-28",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 75선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "updated": "2026-12-29",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-29T09:00:00+09:00",
+    "updatedAt": "2026-12-29T10:10:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -25,7 +25,7 @@
         "note": "짧은 꿀팁과 링크"
       }
     ],
-    "sources": "가격·할인율·평점·후기 수는 2026.12.28 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+    "sources": "가격·할인율·평점·후기 수는 2026.12.29 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
     "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
   },
   "categories": [
@@ -2301,6 +2301,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-adhesive-aluminum-toilet-paper-holder.jpg"
+    },
+    {
+      "no": 74,
+      "id": "comet-home-metal-shower-hose-1-5m",
+      "brand": "코멧",
+      "name": "홈 메탈 샤워호스 1.5m",
+      "option": "1.5m · 스테인리스 스틸 외관 + EPDM 내부 · 국제 규격 나사 · 은색",
+      "fullName": "코멧 홈 메탈 샤워호스, 1.5m",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 3580,
+      "priceLabel": "3,580원",
+      "priceNote": "로켓배송 · 최대적립 179원 · 스테인리스 스틸 + EPDM 이중 구조 · 국제 규격 나사 · 1.5m/2m(4,270원) · 평점 4.5 · 리뷰 10,994",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 10994,
+      "point": "스테인리스 스틸 겉면에 EPDM 속관을 넣은 이중 구조 메탈 샤워호스. 국제 규격 나사라 대부분의 샤워헤드와 수전에 맞고, 1.5m는 좁은 욕실에서 바닥에 닿지 않아요. 평점 4.5·리뷰 10,994개, 로우차트 3주 평균 3,580원과 같은 역대 최저가 구간이에요.",
+      "caution": "메탈 표면 틈새에 물때와 곰팡이가 낄 수 있고, 오래 조여 꽉 붙은 기존 호스는 몽키스패너가 필요해요. 과하게 조이면 제품이 상하거나 나사가 헐거워질 수 있어요. 로우차트 최저 3,580원·최고 5,530원·3주 평균 3,580원, 타이밍 평균 3,648원, 바라두르 최고 3,840원·평균 3,642원.",
+      "link": "https://link.coupang.com/a/jRBVbg7NWC",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/15m-3580.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/15m-3580.html",
+      "imageAlt": "코멧 홈 메탈 샤워호스 1.5m, 스테인리스 스틸 실버",
+      "date": "2026-12-29",
+      "tags": [
+        "샤워호스추천",
+        "메탈샤워호스",
+        "샤워기호스교체"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-metal-shower-hose-1-5m.jpg"
+    },
+    {
+      "no": 75,
+      "id": "comet-home-trolley-multi-laundry-basket-3tier",
+      "brand": "코멧",
+      "name": "홈 이동식 트롤리 멀티 빨래바구니 3단, 아이보리",
+      "option": "3단 · 434×333×1,089mm · PP · 바퀴 4개 · 상단 선반 · 약 3.23kg",
+      "fullName": "코멧 홈 이동식 트롤리 멀티 빨래바구니 3단, 아이보리",
+      "category": "clean",
+      "categoryLabel": "청소·정리",
+      "price": 15990,
+      "priceLabel": "15,990원",
+      "priceNote": "로켓배송 · 최대적립 800원 · 434×333×1,089mm · 3단 분리 바구니 · 바퀴 4개 · 평점 4.5 · 리뷰 7,650",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 7650,
+      "point": "3단 분리 바구니와 상단 선반, 바퀴 4개를 갖춘 이동식 빨래바구니. 세로형(가로 43.4cm×세로 33.3cm)이라 좁은 세탁실·베란다에 세워 두기 좋고, 통풍 구멍이 있어 젖은 수건을 넣어도 냄새가 덜 쌓여요. 평점 4.5·리뷰 7,650개.",
+      "caution": "끼워 맞추는 조립이라 무거운 빨래를 가득 채워 흔들면 기둥이 흔들릴 수 있고, 2인 이상 가구엔 바구니가 작다는 후기가 있어요. 바퀴 고정 장치가 없어 기울어진 바닥에선 밀릴 수 있어요. 로우차트 최저 13,650원·최고 18,850원·3주 평균 15,990원, 최저가까지 2,340원.",
+      "link": "https://link.coupang.com/a/jRB0xm9Du8",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/3-15990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/3-15990.html",
+      "imageAlt": "코멧 홈 이동식 트롤리 멀티 빨래바구니 3단, 아이보리",
+      "date": "2026-12-29",
+      "tags": [
+        "빨래바구니추천",
+        "이동식빨래바구니",
+        "트롤리빨래바구니"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-trolley-multi-laundry-basket-3tier.jpg"
     }
   ]
 }
