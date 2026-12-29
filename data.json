@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 75선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 77선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
     "updated": "2026-12-29",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-29T10:10:00+09:00",
+    "updatedAt": "2026-12-29T12:55:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -2363,6 +2363,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-home-trolley-multi-laundry-basket-3tier.jpg"
+    },
+    {
+      "no": 76,
+      "id": "comet-home-magnetic-fridge-shelf-2pack",
+      "brand": "코멧",
+      "name": "홈 초강력 냉장고 자석 선반 2개입, 블랙",
+      "option": "2개입 · 24.3×12.3×9.3cm · 철제 분체도장 · 최대 3kg · 무타공 자석",
+      "fullName": "코멧 초강력 냉장고 자석 선반 2개입, 블랙",
+      "category": "kitchen",
+      "categoryLabel": "주방·식기",
+      "price": 10990,
+      "priceLabel": "10,990원",
+      "priceNote": "로켓배송 · 최대적립 550원 · 24.3×12.3×9.3cm · 2개입 · 최대 3kg · 평점 5.0 · 리뷰 11,593",
+      "originalPrice": 21500,
+      "discountRate": 48,
+      "rating": 5.0,
+      "reviews": 11593,
+      "point": "뒷판 전체가 자석인 무타공 선반 2개입. 냉장고 옆면에는 양념통·커피, 세탁기 옆면에는 세제, 현관문에는 마스크와 차키를 두기 좋고 가드 레일과 앞턱이 있어 병이 쏟아지지 않아요. 평점 5.0·리뷰 11,593개, 로우차트 3주 평균 10,990원과 같은 수준.",
+      "caution": "자석이 붙는 철판 면에서만 쓸 수 있어 자성이 약한 스테인리스·유리·곡면·목재에는 붙지 않아요. 철판이 얇아 세게 누르면 휘는 느낌이 있고 자석이 강해 위치를 옮기려면 통째로 떼어야 해요. 로우차트 최저 10,820원·최고 17,390원·3주 평균 10,990원, 헤이딜 3개월 평균 11,154원.",
+      "link": "https://link.coupang.com/a/jRPxc6H38e",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/2-10990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/2-10990.html",
+      "imageAlt": "코멧 초강력 냉장고 자석 선반 2개입, 블랙",
+      "date": "2026-12-29",
+      "tags": [
+        "냉장고자석선반",
+        "자석선반",
+        "무타공선반"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-magnetic-fridge-shelf-2pack.jpg"
+    },
+    {
+      "no": 77,
+      "id": "comet-home-non-slip-pants-hanger-30",
+      "brand": "코멧",
+      "name": "홈 논슬립 바지걸이, 베이지, 30개",
+      "option": "30개 · 0.6mm 슬림 · PVC 논슬립 코팅 · 앞이 열린 막대형 · 금속 고리",
+      "fullName": "코멧 홈 논슬립 바지걸이, 베이지, 30개",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 12990,
+      "priceLabel": "12,990원",
+      "priceNote": "로켓배송 · 최대적립 650원 · 30개(1개당 433원) · 0.6mm 슬림 · PVC 논슬립 코팅 · 평점 5.0 · 리뷰 49,015",
+      "originalPrice": 23970,
+      "discountRate": 46,
+      "rating": 5.0,
+      "reviews": 49015,
+      "point": "0.6mm로 얇은 앞이 열린 막대형 바지걸이 30개. PVC 논슬립 코팅이라 슬랙스·실크 같은 미끄러운 소재도 흘러내리지 않고, 집게형처럼 자국이 남지 않아요. 평점 5.0·리뷰 49,015개, 30개 12,990원(1개당 433원).",
+      "caution": "고리가 회전형이 아니어서 문틀·건조대처럼 방향이 다른 곳에는 걸기 불편하고, 억지로 돌리면 고리가 부러질 수 있어요. 코팅이 끈끈해 옷을 뺄 때 뻑뻑하고 두꺼운 옷은 여러 벌 걸면 휘는 후기가 있어요. 로우차트 최저 9,250원·최고 12,990원·3주 평균 12,990원, 헤이딜 최근 90일 최저 12,990원.",
+      "link": "https://link.coupang.com/a/jRPyFZTyrA",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/30-12990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/30-12990.html",
+      "imageAlt": "코멧 홈 논슬립 바지걸이, 베이지, 30개",
+      "date": "2026-12-29",
+      "tags": [
+        "논슬립바지걸이",
+        "바지걸이추천",
+        "옷장정리"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-non-slip-pants-hanger-30.jpg"
     }
   ]
 }
