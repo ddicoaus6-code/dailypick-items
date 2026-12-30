@@ -3,10 +3,10 @@
     "name": "DailyPick",
     "title": "DailyPick · 자취·생활꿀템 큐레이션",
     "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 81선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-    "updated": "2026-12-29",
+    "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 83선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+    "updated": "2026-12-30",
     "issue": "ISSUE 01",
-    "updatedAt": "2026-12-29T21:25:00+09:00",
+    "updatedAt": "2026-12-30T09:20:00+09:00",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "channels": [
       {
@@ -25,7 +25,7 @@
         "note": "짧은 꿀팁과 링크"
       }
     ],
-    "sources": "가격·할인율·평점·후기 수는 2026.12.29 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+    "sources": "가격·할인율·평점·후기 수는 2026.12.30 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
     "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
   },
   "categories": [
@@ -2549,6 +2549,68 @@
       ],
       "featured": false,
       "image": "assets/img/items/comet-home-silicone-oven-mitts-gray-2p.jpg"
+    },
+    {
+      "no": 82,
+      "id": "comet-domestic-bubble-wrap-aircap-50cm-50m",
+      "brand": "코멧",
+      "name": "국내생산 뽁뽁이 에어캡 50cm x 50m, 반투명, 1개",
+      "option": "반투명 · 1개 · 50cm×50m 롤 · 국내생산",
+      "fullName": "코멧 국내생산 뽁뽁이 에어캡 50cm x 50m, 반투명, 1개",
+      "category": "winter",
+      "categoryLabel": "겨울·난방",
+      "price": 6990,
+      "priceLabel": "6,990원",
+      "priceNote": "로켓배송 · 최대적립 350원 · 50cm×50m 롤 · 국내생산 · 평점 5.0 · 리뷰 33,211",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 5.0,
+      "reviews": 33211,
+      "point": "창문에 붙여 겨울 찬바람과 결로를 줄이는 국내생산 뽁뽁이 에어캡 한 롤(50cm×50m). 물을 뿌린 유리에 붙이면 공기층이 생기고, 포장용으로도 써요. 평점 5.0·리뷰 33,211개(로우차트 기준), 6,990원.",
+      "caution": "손으로는 잘 안 뜯겨 가위가 필요하고, 롤 부피가 커서 보관 자리를 잡아야 해요. 반투명이라 바깥이 보이고, 창틀 틈 바람까지 막으려면 문풍지를 함께 써야 해요. 로우차트 최저 5,630원·최고 10,500원·3주 평균 6,990원(12/28), 4UPrice 최저 5,100원.",
+      "link": "https://link.coupang.com/a/jTfdaOILpA",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/50cm50m-6990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/50cm50m-6990.html",
+      "imageAlt": "코멧 국내생산 뽁뽁이 에어캡 50cm x 50m, 반투명, 1개",
+      "date": "2026-12-30",
+      "tags": [
+        "뽁뽁이",
+        "뽁뽁이에어캡",
+        "창문단열"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-domestic-bubble-wrap-aircap-50cm-50m.jpg"
+    },
+    {
+      "no": 83,
+      "id": "comet-home-microfiber-sofa-pad-gray-4p",
+      "brand": "코멧",
+      "name": "홈 극세사 쇼파패드, 그레이, 4인용(65×230cm)",
+      "option": "그레이 · 4인용 65×230cm · 극세사 사각 퀼팅 · 뒷면 논슬립",
+      "fullName": "코멧 홈 극세사 쇼파패드, 그레이, 4인용(65×230cm)",
+      "category": "living",
+      "categoryLabel": "욕실·생활",
+      "price": 16990,
+      "priceLabel": "16,990원",
+      "priceNote": "로켓배송 · 최대적립 738원 · 65×230cm 4인용 · 사각 퀼팅·논슬립 · 평점 4.5 · 리뷰 794",
+      "originalPrice": null,
+      "discountRate": null,
+      "rating": 4.5,
+      "reviews": 794,
+      "point": "겨울에 차가운 가죽소파에 깔아 쓰는 극세사 쇼파패드. 사각 퀼팅 봉제에 뒷면 논슬립으로 밀리지 않고, 3인용(65×180cm) 옵션도 있어요. 평점 4.5·리뷰 794개, 16,990원.",
+      "caution": "색상이 그레이 한 가지뿐이고 오래 쓰면 조금 밀린다는 후기가 있어요. 두툼한 패드라 세탁 후 마르는 데 시간이 걸려요. 4인용 230cm라 3인용 소파엔 남아요. 로우차트 최저 15,090원·최고 21,410원·3주 평균 17,170원(12/29), 타이밍 최저 12,130원.",
+      "link": "https://link.coupang.com/a/jTffqHTPd6",
+      "blog": "https://play-pgill-note.blogspot.com/2026/12/4-16990.html",
+      "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/4-16990.html",
+      "imageAlt": "코멧 홈 극세사 쇼파패드, 그레이, 4인용(65×230cm)",
+      "date": "2026-12-30",
+      "tags": [
+        "극세사쇼파패드",
+        "쇼파패드",
+        "소파패드"
+      ],
+      "featured": false,
+      "image": "assets/img/items/comet-home-microfiber-sofa-pad-gray-4p.jpg"
     }
   ]
 }
