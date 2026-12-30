@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 85선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 87선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-30",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-30T12:45:00+09:00",
+  "updatedAt": "2026-12-30T18:55:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -2673,6 +2673,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-home-2tier-sliding-mesh-kitchen-shelf-white.jpg"
+  },
+  {
+   "no": 86,
+   "id": "comet-kitchen-rubber-gloves-gray-m-5set",
+   "brand": "코멧",
+   "name": "키친 고무장갑, 그레이, 중(M), 5세트",
+   "option": "그레이 · 중(M) · 5세트(5켤레) · 길이 33cm · 손 둘레 20cm · 라텍스",
+   "fullName": "코멧 키친 고무장갑, 그레이, 중(M), 5세트",
+   "category": "kitchen",
+   "categoryLabel": "주방·식기",
+   "price": 7990,
+   "priceLabel": "7,990원",
+   "priceNote": "로켓배송 · 최대적립 400원 · 1세트당 1,598원 · 평점 4.5 · 리뷰 33,875",
+   "originalPrice": 20000,
+   "discountRate": 60,
+   "rating": 4.5,
+   "reviews": 33875,
+   "point": "손목을 덮는 길이 33cm 천연고무 라텍스 고무장갑 5켤레. 손바닥 미끄럼 방지 요철로 젖은 그릇을 집어도 덜 미끄러지고 1세트당 1,598원 꼴이에요. 평점 4.5·리뷰 33,875개, 7,990원.",
+   "caution": "고무 냄새가 난다는 후기가 있고, 손이 큰 편은 중(M)이 꽉 낄 수 있어 대(L)가 나아요. 라텍스 알레르기는 주의. 인디핑크 5세트는 7,200원, 10세트는 15,500원. 로우차트 최저 6,690원·최고 8,600원·3주 평균 7,990원과 동일(12/30), 꿀딜 45일 내내 7,990원.",
+   "link": "https://link.coupang.com/a/jTUYTw4L5E",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/m-5-7990.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/m-5-7990.html",
+   "imageAlt": "코멧 키친 고무장갑, 그레이, 중(M), 5세트",
+   "date": "2026-12-30",
+   "tags": [
+    "고무장갑",
+    "고무장갑추천",
+    "설거지장갑"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-kitchen-rubber-gloves-gray-m-5set.jpg"
+  },
+  {
+   "no": 87,
+   "id": "comet-home-wire-living-box-66l-gray-2pack",
+   "brand": "코멧",
+   "name": "홈 대용량 프리미엄 와이어 리빙박스 66L, 그레이, 2개",
+   "option": "그레이 · 66L · 2개 · 50×40×33cm · 패브릭+스틸 와이어 · 접이식",
+   "fullName": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L, 그레이, 2개",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 14490,
+   "priceLabel": "14,490원",
+   "priceNote": "로켓배송 · 최대적립 725원 · 1개당 7,245원 · 50×40×33cm · 평점 5.0 · 리뷰 18,124",
+   "originalPrice": 19520,
+   "discountRate": 26,
+   "rating": 5.0,
+   "reviews": 18124,
+   "point": "철제 와이어 프레임이 형태를 잡아 주는 66L 접이식 패브릭 리빙박스 2개. 위·앞 지퍼와 투명창으로 쌓아 둔 채 꺼내기 쉽고 이불·겨울옷 정리에 맞아요. 평점 5.0·리뷰 18,124개, 14,490원.",
+   "caution": "무거운 걸 쌓으면 와이어가 휜다는 후기가 있고, 2개를 쌓으면 높이가 66cm라 놓을 자리를 재야 해요. 물세탁 불가. 12/25 730원 올라 로우차트 최저 12,120원·최고 19,520원·3주 평균 13,934원보다 3% 비쌈(12/30). 같은 옥스퍼드 100L 2개는 12,500원.",
+   "link": "https://link.coupang.com/a/jTU05OPgWW",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/66l-14490.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/66l-14490.html",
+   "imageAlt": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L, 그레이, 2개",
+   "date": "2026-12-30",
+   "tags": [
+    "리빙박스",
+    "이불정리함",
+    "옷정리함"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-home-wire-living-box-66l-gray-2pack.jpg"
   }
  ]
 }
