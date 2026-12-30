@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 87선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 89선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-30",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-30T18:55:00+09:00",
+  "updatedAt": "2026-12-30T21:50:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -2735,6 +2735,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-home-wire-living-box-66l-gray-2pack.jpg"
+  },
+  {
+   "no": 88,
+   "id": "comet-home-round-fur-rug-60cm-white",
+   "brand": "코멧",
+   "name": "홈 원형 퍼 러그 60cm, 화이트",
+   "option": "60cm · 화이트 · 원형 · 앞면 퍼 / 뒷면 인조가죽 · 1개",
+   "fullName": "코멧 홈 원형 퍼 러그 60cm, 화이트",
+   "category": "winter",
+   "categoryLabel": "겨울·난방",
+   "price": 10030,
+   "priceLabel": "10,030원",
+   "priceNote": "로켓배송 · 최대적립 501원 · 60cm 원형 · 평점 5.0 · 리뷰 935",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 5.0,
+   "reviews": 935,
+   "point": "지름 60cm 원형 퍼 러그. 앞면은 길이감 있는 퍼, 뒷면은 밀리지 않는 인조가죽 마감이라 침대 옆·트리 아래 같은 좁은 자리에 포인트로 깔기 좋아요. 평점 5.0·리뷰 935개, 10,030원.",
+   "caution": "개봉 직후 화학 냄새가 나 베란다에 이틀 둬야 빠졌다는 후기가 있고, 진공포장에 눌려 와 손으로 빗어줘야 제 모양이 나요. 60cm는 거실 전체용이 아닌 포인트 크기이고 세탁기 세탁 비권장. 로우차트 최저 7,710원·최고 10,890원·3주 평균 10,002원과 동일(12/30), 12/20 10,140원→10,030원.",
+   "link": "https://link.coupang.com/a/jT7txi6SnA",
+   "blog": "",
+   "blogUrl": "",
+   "imageAlt": "코멧 홈 원형 퍼 러그 60cm, 화이트",
+   "date": "2026-12-30",
+   "tags": [
+    "원형러그",
+    "퍼러그",
+    "자취방인테리어"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-home-round-fur-rug-60cm-white.jpg"
+  },
+  {
+   "no": 89,
+   "id": "comet-home-bamboo-character-loop-towel-5p",
+   "brand": "코멧",
+   "name": "홈 대나무섬유 캐릭터 고리수건 5P, 혼합색상, 1세트",
+   "option": "혼합색상 · 34×34cm · 5장(화이트·옐로우·핑크·민트·블루) · 레이온 100%",
+   "fullName": "코멧 홈 대나무섬유 캐릭터 고리수건 5P, 혼합색상, 1세트",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 7290,
+   "priceLabel": "7,290원",
+   "priceNote": "로켓배송 · 최대적립 365원 · 장당 1,458원 · 34×34cm · 평점 5.0 · 리뷰 7,418",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 5.0,
+   "reviews": 7418,
+   "point": "대나무섬유(레이온 100%) 34×34cm 고리수건 5장 세트. 화이트 고양이·옐로우 여우·핑크 사자·민트 펭귄·블루 곰돌이 자수로 구분해 쓰기 좋고 장당 1,458원 꼴이에요. 평점 5.0·리뷰 7,418개, 7,290원.",
+   "caution": "두께가 얇아 두꺼운 수건을 좋아하면 아쉽고, 처음 몇 번은 흡수가 덜해 서너 번 빨아 써야 한다는 후기가 있어요. 고리 마감 실밥·먼지 언급도 있고 36개월 미만 아동 사용 금지. 로우차트 최저 6,980원·최고 12,070원·3주 평균 7,290원과 동일(12/30), 45일째 7,290원 유지.",
+   "link": "https://link.coupang.com/a/jT7vumZw2S",
+   "blog": "",
+   "blogUrl": "",
+   "imageAlt": "코멧 홈 대나무섬유 캐릭터 고리수건 5P, 혼합색상, 1세트",
+   "date": "2026-12-30",
+   "tags": [
+    "고리수건",
+    "주방수건",
+    "핸드타월"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-home-bamboo-character-loop-towel-5p.jpg"
   }
  ]
 }
