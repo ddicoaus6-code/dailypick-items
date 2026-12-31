@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 91선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 93선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
   "updated": "2026-12-31",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-31T09:25:00+09:00",
+  "updatedAt": "2026-12-31T12:50:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -2859,6 +2859,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-home-stainless-304-hook-20p-silver.jpg"
+  },
+  {
+   "no": 92,
+   "id": "comet-home-spa-therapy-bathtub-white",
+   "brand": "코멧",
+   "name": "홈 스파 테라피 욕조, 화이트, 1개",
+   "option": "화이트 · 98×58×66cm · PP · 약 4.5kg · 배수구 포함",
+   "fullName": "코멧 홈 스파 테라피 욕조, 화이트, 1개",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 16990,
+   "priceLabel": "16,990원",
+   "priceNote": "로켓배송 · 최대적립 850원 · 98×58×66cm · 평점 4.5 · 리뷰 3,030",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 4.5,
+   "reviews": 3030,
+   "point": "욕조 없는 집에 들이는 1인 반신욕조. 98×58×66cm PP 하드형·약 4.5kg, 등받이 103~112도·일체형 좌석·미끄럼 방지 돌기·배수구. 접이식이 아니고 다리를 뻗기는 어렵다. 16,990원, 평점 4.5·리뷰 3,030개.",
+   "caution": "접이식이 아니라 세워 둘 자리가 필요하고 98×58cm 바닥 공간을 먼저 재야 함. 키 165cm 이상은 무릎을 접어야 하고 어깨까지 잠기지 않음. 배수 후 잔수는 기울여 버려야 하고 호스는 기본 구성 아님. 로우차트 최저 15,390원·최고 19,500원·3주 평균 16,990원(12/31).",
+   "link": "https://link.coupang.com/a/jU9znsfBsG",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/16990.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/16990.html",
+   "imageAlt": "코멧 홈 스파 테라피 욕조, 화이트, 1개",
+   "date": "2026-12-31",
+   "tags": [
+    "반신욕조",
+    "욕조추천",
+    "홈스파"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-home-spa-therapy-bathtub-white.jpg"
+  },
+  {
+   "no": 93,
+   "id": "comet-home-shoulder-bump-nonslip-hanger-30-gray",
+   "brand": "코멧",
+   "name": "홈 어깨 뿔 방지 논슬립 옷걸이, 그레이, 30개",
+   "option": "그레이 · 30개 · 42.5×20cm · 논슬립 코팅 · 금속 고리 고정형",
+   "fullName": "코멧 홈 어깨 뿔 방지 논슬립 옷걸이, 그레이, 30개",
+   "category": "clean",
+   "categoryLabel": "청소·정리",
+   "price": 15890,
+   "priceLabel": "15,890원",
+   "priceNote": "로켓배송 · 최대적립 795원 · 개당 530원 · 평점 5.0 · 리뷰 61,489",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 5.0,
+   "reviews": 61489,
+   "point": "어깨 라인이 팔뚝까지 둥글게 내려와 니트 어깨 뿔을 막아 주는 논슬립 옷걸이 30개. 42.5×20cm·논슬립 코팅·금속 고리, 나시끈·바지 걸이 홈. 개당 530원, 평점 5.0·리뷰 61,489개.",
+   "caution": "고리가 고정형이라 돌아가지 않고 길이가 짧아 카라 있는 재킷은 목 부분이 뜸. 논슬립이 강해 옷을 뺄 때 뻑뻑하고 얇은 티셔츠 목이 늘 수 있음. 무거운 아우터에는 휘거나 버거울 수 있고 새 제품 코팅 냄새가 남. 로우차트 최저 15,390원·최고 18,790원·3주 평균 15,890원(12/30).",
+   "link": "https://link.coupang.com/a/jU9ABFgqEC",
+   "blog": "https://play-pgill-note.blogspot.com/2026/12/30-15890.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2026/12/30-15890.html",
+   "imageAlt": "코멧 홈 어깨 뿔 방지 논슬립 옷걸이, 그레이, 30개",
+   "date": "2026-12-31",
+   "tags": [
+    "어깨뿔방지",
+    "논슬립옷걸이",
+    "옷장정리"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-home-shoulder-bump-nonslip-hanger-30-gray.jpg"
   }
  ]
 }
