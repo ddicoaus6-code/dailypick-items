@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 93선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-  "updated": "2026-12-31",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 95선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "updated": "2027-01-01",
   "issue": "ISSUE 01",
-  "updatedAt": "2026-12-31T12:50:00+09:00",
+  "updatedAt": "2027-01-01T18:55:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -25,7 +25,7 @@
     "note": "짧은 꿀팁과 링크"
    }
   ],
-  "sources": "가격·할인율·평점·후기 수는 2026.12.31 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+  "sources": "가격·할인율·평점·후기 수는 2027.01.01 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
   "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
  },
  "categories": [
@@ -2921,6 +2921,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-home-shoulder-bump-nonslip-hanger-30-gray.jpg"
+  },
+  {
+   "no": 94,
+   "id": "comet-bathroom-puzzle-mat-30x30-gray-16p",
+   "brand": "코멧",
+   "name": "욕실 퍼즐매트 30 x 30 cm, 그레이, 16개",
+   "option": "그레이 · 16개 · 30×30×0.9cm · TPE · 조립식 퍼즐 · 물빠짐 구멍",
+   "fullName": "코멧 욕실 퍼즐매트 30 x 30 cm, 그레이, 16개",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 11990,
+   "priceLabel": "11,990원",
+   "priceNote": "로켓배송 · 최대적립 600원 · 개당 749원 · 평점 4.5 · 리뷰 6,023",
+   "originalPrice": null,
+   "discountRate": null,
+   "rating": 4.5,
+   "reviews": 6023,
+   "point": "찬 욕실 타일 위에 조각 단위로 까는 TPE 조립식 퍼즐매트 16개(4×4=120×120cm). 0.9cm 두께·큼직한 물빠짐 구멍, 11,990원, 평점 4.5·리뷰 6,023개.",
+   "caution": "끼울 때 손이 아플 수 있어 장갑이나 수건이 필요하고 가장자리를 자르면 단면이 날카로움. 물기가 남은 바닥에서는 조각이 조금 밀리고 무게가 한쪽에 쌓이면 갈라지거나 터졌다는 후기도 있음. 두께 0.9cm라 문 틈이 좁으면 문이 밀릴 수 있음. 로우차트 최저 11,080원·최고 13,890원·3주 평균 11,990원(1/1).",
+   "link": "https://link.coupang.com/a/jXd6AY2096",
+   "blog": "https://play-pgill-note.blogspot.com/2027/01/09cm-3030-16-11990.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2027/01/09cm-3030-16-11990.html",
+   "imageAlt": "코멧 욕실 퍼즐매트 30 x 30 cm, 그레이, 16개",
+   "date": "2027-01-01",
+   "tags": [
+    "욕실퍼즐매트",
+    "퍼즐매트",
+    "욕실매트"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-bathroom-puzzle-mat-30x30-gray-16p.jpg"
+  },
+  {
+   "no": 95,
+   "id": "comet-kitchen-expandable-frying-pan-rack-white",
+   "brand": "코멧 키친",
+   "name": "확장형 후라이팬 정리대, 화이트",
+   "option": "화이트 · 31.5~57.5×18×18cm · 철제 분체도장 · 확장형 · 최대 6개",
+   "fullName": "코멧 키친 확장형 후라이팬 정리대, 화이트",
+   "category": "kitchen",
+   "categoryLabel": "주방·식기",
+   "price": 6990,
+   "priceLabel": "6,990원",
+   "priceNote": "로켓배송 · 최대적립 350원 · 22% 할인 표기 · 평점 4.5 · 리뷰 12,665",
+   "originalPrice": 8990,
+   "discountRate": 22,
+   "rating": 4.5,
+   "reviews": 12665,
+   "point": "프라이팬을 세워 꽂는 철제 정리대. 폭이 31.5~57.5cm로 늘어나 하부장에 맞고 높이 18cm·최대 6개 수납, 칸막이를 원하는 홈에 끼워 간격 조절. 6,990원, 평점 4.5·리뷰 12,665개.",
+   "caution": "완전 고정형이 아니라 힘을 주면 밀리며 칸 간격은 정해진 홈에서만 고를 수 있음. 지름 큰 팬은 높이 18cm 위로 튀어나오고 폭을 넓게 벌리면 무거운 무쇠팬에는 불리함. 칸막이를 안쪽에서 끼우는 방식이라 조립이 처음엔 헷갈릴 수 있음. 로우차트 최저 5,860원·최고 9,390원·3주 평균 6,990원(1/1).",
+   "link": "https://link.coupang.com/a/jXd7Xw6x9U",
+   "blog": "https://play-pgill-note.blogspot.com/2027/01/315575cm-6990.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2027/01/315575cm-6990.html",
+   "imageAlt": "코멧 키친 확장형 후라이팬 정리대, 화이트",
+   "date": "2027-01-01",
+   "tags": [
+    "후라이팬정리대",
+    "주방정리",
+    "주방수납"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-kitchen-expandable-frying-pan-rack-white.jpg"
   }
  ]
 }
