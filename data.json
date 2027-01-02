@@ -3,10 +3,10 @@
   "name": "DailyPick",
   "title": "DailyPick · 자취·생활꿀템 큐레이션",
   "tagline": "자취방이 조금 더, 살기 좋아지는 것들.",
-  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 95선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
-  "updated": "2027-01-01",
+  "description": "가격·평점·후기 수를 뜯어보고 고른 자취·생활꿀템 97선. 좋은 점만큼 아쉬운 점도 함께 적었습니다.",
+  "updated": "2027-01-02",
   "issue": "ISSUE 01",
-  "updatedAt": "2027-01-01T18:55:00+09:00",
+  "updatedAt": "2027-01-02T18:58:00+09:00",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "channels": [
    {
@@ -25,7 +25,7 @@
     "note": "짧은 꿀팁과 링크"
    }
   ],
-  "sources": "가격·할인율·평점·후기 수는 2027.01.01 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+  "sources": "가격·할인율·평점·후기 수는 2027.01.02 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
   "disclaimer": "본 사이트의 상품 정보는 구매자 후기와 공개 스펙을 정리한 것으로, 직접 사용 후기가 아닙니다."
  },
  "categories": [
@@ -2983,6 +2983,68 @@
    ],
    "featured": false,
    "image": "assets/img/items/comet-kitchen-expandable-frying-pan-rack-white.jpg"
+  },
+  {
+   "no": 96,
+   "id": "natureliving-two-way-bin-pedal-10l-beige",
+   "brand": "네이쳐리빙",
+   "name": "투 웨이 빈 페달 휴지통 10L, 베이지, 1개",
+   "option": "베이지 · 10L · 20×27×34cm · PP · 페달+위 누르개 · 뚜껑 조립식",
+   "fullName": "네이쳐리빙 투 웨이 빈 페달 휴지통 10L, 베이지, 1개",
+   "category": "living",
+   "categoryLabel": "욕실·생활",
+   "price": 6900,
+   "priceLabel": "6,900원",
+   "priceNote": "로켓배송 · 최대적립 310원 · 29% 할인 표기 · 평점 4.4~4.5 · 리뷰 8,132",
+   "originalPrice": 9810,
+   "discountRate": 29,
+   "rating": 4.5,
+   "reviews": 8132,
+   "point": "발로 밟는 페달과 위쪽 누르개, 두 가지로 열리는 10L 페달 휴지통. 20×27×34cm PP, 6,900원으로 3주 평균 9,490원보다 27% 싸고 관측 역대 최저가. 평점 4.4~4.5·리뷰 8,132개.",
+   "caution": "사각형 통이라 10L 종량제 봉투가 잘 안 맞아 20L 봉투나 마트봉투 4호를 쓰는 후기가 많음. 뚜껑이 얇고 닫는 소리가 크다는 평, 가벼워서 페달 밟을 때 통이 조금 밀림. 로우차트 최저 6,900원·최고 9,970원·3주 평균 9,490원(1/2).",
+   "link": "https://link.coupang.com/a/jYSBuCUUtE",
+   "blog": "https://play-pgill-note.blogspot.com/2027/01/6900-10l.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2027/01/6900-10l.html",
+   "imageAlt": "네이쳐리빙 투 웨이 빈 페달 휴지통 10L, 베이지, 1개",
+   "date": "2027-01-02",
+   "tags": [
+    "페달휴지통",
+    "10L휴지통",
+    "휴지통"
+   ],
+   "featured": false,
+   "image": "assets/img/items/natureliving-two-way-bin-pedal-10l-beige.jpg"
+  },
+  {
+   "no": 97,
+   "id": "comet-3gen-180-pulp-mop-refill-pad",
+   "brand": "코멧",
+   "name": "3세대 180도 펄프청소기 밀대걸레+리필패드 1장, 1세트",
+   "option": "1세트 · 32.5×6×134.5cm · PVA 펄프 스펀지 헤드 · 180도 회전 · 리필패드 1장",
+   "fullName": "코멧 3세대 180도 펄프청소기 밀대걸레+리필패드 1장, 1세트",
+   "category": "clean",
+   "categoryLabel": "청소·정리",
+   "price": 11490,
+   "priceLabel": "11,490원",
+   "priceNote": "로켓배송 · 최대적립 575원 · 정가 19,000원 39% 할인 표기 · 평점 4.4 · 리뷰 2,019",
+   "originalPrice": 19000,
+   "discountRate": 39,
+   "rating": 4.4,
+   "reviews": 2019,
+   "point": "물을 머금은 PVA 펄프 스펀지로 먼지를 닦고 손잡이로 물기를 짜는 밀대걸레. 32.5×6×134.5cm, 180도 회전 헤드, 리필패드 1장 포함. 11,490원, 평점 4.4·리뷰 2,019개.",
+   "caution": "마르면 패드가 딱딱해져 물에 불려야 하고 오래 두면 냄새가 난다는 후기가 있음. 스프레이 밀대와 달리 물통이 없어 세면대나 양동이에 헹궈 짜야 함. 리필패드 별매. 로우차트 최저 9,100원·최고 19,890원·3주 평균 11,490원(1/2), 굿Buy 120일 관측 11,380~11,490원.",
+   "link": "https://link.coupang.com/a/jYSCMNOpMG",
+   "blog": "https://play-pgill-note.blogspot.com/2027/01/3-180-11490.html",
+   "blogUrl": "https://play-pgill-note.blogspot.com/2027/01/3-180-11490.html",
+   "imageAlt": "코멧 3세대 180도 펄프청소기 밀대걸레+리필패드 1장, 1세트",
+   "date": "2027-01-02",
+   "tags": [
+    "밀대걸레",
+    "펄프청소기",
+    "펄프밀대"
+   ],
+   "featured": false,
+   "image": "assets/img/items/comet-3gen-180-pulp-mop-refill-pad.jpg"
   }
  ]
 }
